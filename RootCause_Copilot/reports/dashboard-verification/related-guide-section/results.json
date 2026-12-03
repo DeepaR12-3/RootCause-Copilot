@@ -1,0 +1,375 @@
+{
+  "at": "2026-11-02T14:37:55.871Z",
+  "database": "throwaway copy",
+  "browser": "Google Chrome, headless, driven by playwright-core",
+  "checks": [
+    {
+      "name": "pod_crash: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pod_crash: title and section heading shown",
+      "pass": true,
+      "detail": "CrashLoopBackOff troubleshooting › How to investigate"
+    },
+    {
+      "name": "pod_crash: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pod_crash: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pod_crash: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 2"
+    },
+    {
+      "name": "pod_crash: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "container_restart: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "container_restart: title and section heading shown",
+      "pass": true,
+      "detail": "CrashLoopBackOff troubleshooting › Common causes"
+    },
+    {
+      "name": "container_restart: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "container_restart: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "container_restart: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 4"
+    },
+    {
+      "name": "container_restart: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "database_failure: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "database_failure: title and section heading shown",
+      "pass": true,
+      "detail": "Database connection failures › Symptoms"
+    },
+    {
+      "name": "database_failure: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "database_failure: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "database_failure: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 2"
+    },
+    {
+      "name": "database_failure: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cpu_pressure: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cpu_pressure: title and section heading shown",
+      "pass": true,
+      "detail": "High CPU and CPU saturation › How to investigate"
+    },
+    {
+      "name": "cpu_pressure: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cpu_pressure: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cpu_pressure: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 2"
+    },
+    {
+      "name": "cpu_pressure: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "memory_pressure: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "memory_pressure: title and section heading shown",
+      "pass": true,
+      "detail": "OOMKilled and memory exhaustion › How to investigate"
+    },
+    {
+      "name": "memory_pressure: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "memory_pressure: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "memory_pressure: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 4"
+    },
+    {
+      "name": "memory_pressure: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "network_latency: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "network_latency: title and section heading shown",
+      "pass": true,
+      "detail": "Network latency and packet loss between services › How to investigate"
+    },
+    {
+      "name": "network_latency: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "network_latency: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "network_latency: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 4"
+    },
+    {
+      "name": "network_latency: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "packet_loss: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "packet_loss: title and section heading shown",
+      "pass": true,
+      "detail": "Network latency and packet loss between services › How to investigate"
+    },
+    {
+      "name": "packet_loss: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "packet_loss: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "packet_loss: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 4"
+    },
+    {
+      "name": "packet_loss: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid_config: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid_config: title and section heading shown",
+      "pass": true,
+      "detail": "Invalid application configuration › Resolution"
+    },
+    {
+      "name": "invalid_config: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid_config: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid_config: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 2"
+    },
+    {
+      "name": "invalid_config: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "http_500: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "http_500: title and section heading shown",
+      "pass": true,
+      "detail": "HTTP 500 error spikes › How to investigate"
+    },
+    {
+      "name": "http_500: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "http_500: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "http_500: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 2"
+    },
+    {
+      "name": "http_500: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness_failure: label shown exactly once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness_failure: title and section heading shown",
+      "pass": true,
+      "detail": "Readiness and liveness probes › Readiness failures"
+    },
+    {
+      "name": "readiness_failure: panel does not claim AI, citation or proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness_failure: panel is apart from the hypotheses and explanation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness_failure: model citation list is gone",
+      "pass": true,
+      "detail": "saved model citations: 4"
+    },
+    {
+      "name": "readiness_failure: explanation still shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a rules-only analysis, with nothing retrieved, shows no panel even after a slower earlier response",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "phone width: no sideways scrolling",
+      "pass": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "no browser errors or failed requests",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "shown": [
+    {
+      "scenario": "pod_crash",
+      "gold": "pod-termination.md",
+      "line": "CrashLoopBackOff troubleshooting › How to investigate"
+    },
+    {
+      "scenario": "container_restart",
+      "gold": "crashloopbackoff.md",
+      "line": "CrashLoopBackOff troubleshooting › Common causes"
+    },
+    {
+      "scenario": "database_failure",
+      "gold": "database-connections.md",
+      "line": "Database connection failures › Symptoms"
+    },
+    {
+      "scenario": "cpu_pressure",
+      "gold": "cpu-saturation.md",
+      "line": "High CPU and CPU saturation › How to investigate"
+    },
+    {
+      "scenario": "memory_pressure",
+      "gold": "oomkilled.md",
+      "line": "OOMKilled and memory exhaustion › How to investigate"
+    },
+    {
+      "scenario": "network_latency",
+      "gold": "network-latency-and-loss.md",
+      "line": "Network latency and packet loss between services › How to investigate"
+    },
+    {
+      "scenario": "packet_loss",
+      "gold": "network-latency-and-loss.md",
+      "line": "Network latency and packet loss between services › How to investigate"
+    },
+    {
+      "scenario": "invalid_config",
+      "gold": "configuration-errors.md",
+      "line": "Invalid application configuration › Resolution"
+    },
+    {
+      "scenario": "http_500",
+      "gold": "http-500-errors.md",
+      "line": "HTTP 500 error spikes › How to investigate"
+    },
+    {
+      "scenario": "readiness_failure",
+      "gold": "probes-and-readiness.md",
+      "line": "Readiness and liveness probes › Readiness failures"
+    }
+  ],
+  "problems": []
+}

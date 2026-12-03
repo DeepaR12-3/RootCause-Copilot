@@ -1,0 +1,64 @@
+﻿{
+ "baseline": {
+  "incidents": 10,
+  "document_at_1": 6,
+  "document_at_3": 6,
+  "section_at_3": 6,
+  "mean_reciprocal_rank": 0.6
+ },
+ "evidence_only": {
+  "incidents": 10,
+  "document_at_1": 6,
+  "document_at_3": 8,
+  "section_at_3": 8,
+  "mean_reciprocal_rank": 0.683
+ },
+ "with_rules": {
+  "incidents": 10,
+  "document_at_1": 7,
+  "document_at_3": 10,
+  "section_at_3": 10,
+  "mean_reciprocal_rank": 0.817
+ }
+}
+pod_crash pod_terminated
+  evidence_only ['OOMKilled and memory exhaust > What it means 0.599', 'CrashLoopBackOff troubleshoo > How to investigate 0.554', 'Unexpected pod termination > What it looks like 0.543']
+  with_rules ['OOMKilled and memory exhaust > What it means 0.632', 'CrashLoopBackOff troubleshoo > How to investigate 0.582', 'Unexpected pod termination > What it looks like 0.562']
+container_restart app_crash
+  evidence_only ['CrashLoopBackOff troubleshoo > How to investigate 0.575', 'CrashLoopBackOff troubleshoo > Common causes 0.568', 'Database connection failures > Resolution 0.484']
+  with_rules ['CrashLoopBackOff troubleshoo > Common causes 0.62', 'CrashLoopBackOff troubleshoo > How to investigate 0.608', 'Invalid application configur > Symptoms 0.508']
+database_failure db_unavailable
+  evidence_only ['test > Common causes 0.604', 'Database connection failures > How to investigate 0.568', 'Database connection failures > Resolution 0.564']
+  with_rules ['test > Common causes 0.609', 'Database connection failures > How to investigate 0.582', 'Database connection failures > Symptoms 0.558']
+cpu_pressure cpu_saturation
+  evidence_only ['High CPU and CPU saturation > How to investigate 0.477', 'High CPU and CPU saturation > Resolution 0.44', 'OOMKilled and memory exhaust > How to investigate 0.405']
+  with_rules ['High CPU and CPU saturation > Resolution 0.498', 'High CPU and CPU saturation > How to investigate 0.496', 'Database connection failures > Symptoms 0.435']
+memory_pressure memory_exhaustion
+  evidence_only ['OOMKilled and memory exhaust > What it means 0.605', 'CrashLoopBackOff troubleshoo > How to investigate 0.569', 'Docker container troubleshoo > Exit codes 0.525']
+  with_rules ['OOMKilled and memory exhaust > What it means 0.57', 'OOMKilled and memory exhaust > How to investigate 0.563', 'CrashLoopBackOff troubleshoo > How to investigate 0.53']
+network_latency network_latency
+  evidence_only ['Network latency and packet l > Resolution 0.547', 'Network latency and packet l > How to investigate 0.515', 'High CPU and CPU saturation > How to investigate 0.504']
+  with_rules ['Network latency and packet l > Resolution 0.609', 'Network latency and packet l > How to investigate 0.6', 'High CPU and CPU saturation > How to investigate 0.547']
+packet_loss packet_loss
+  evidence_only ['HTTP 500 error spikes > Resolution 0.586', 'HTTP 500 error spikes > How to investigate 0.58', 'test > Symptoms 0.533']
+  with_rules ['Network latency and packet l > Resolution 0.632', 'Network latency and packet l > How to investigate 0.624', 'HTTP 500 error spikes > How to investigate 0.525']
+invalid_config invalid_config
+  evidence_only ['CrashLoopBackOff troubleshoo > How to investigate 0.573', 'CrashLoopBackOff troubleshoo > Common causes 0.541', 'Database connection failures > How to investigate 0.538']
+  with_rules ['CrashLoopBackOff troubleshoo > How to investigate 0.588', 'CrashLoopBackOff troubleshoo > Common causes 0.581', 'Invalid application configur > Resolution 0.579']
+http_500 application_error
+  evidence_only ['HTTP 500 error spikes > Resolution 0.627', 'HTTP 500 error spikes > How to investigate 0.591', 'test > Symptoms 0.515']
+  with_rules ['HTTP 500 error spikes > Resolution 0.652', 'HTTP 500 error spikes > How to investigate 0.634', 'test > Symptoms 0.595']
+readiness_failure readiness_failure
+  evidence_only ['Readiness and liveness probe > Readiness failures 0.617', 'Readiness and liveness probe > How to investigate 0.593', 'Database connection failures > Resolution 0.472']
+  with_rules ['Readiness and liveness probe > Readiness failures 0.632', 'Readiness and liveness probe > How to investigate 0.597', 'Database connection failures > Resolution 0.49']
+pod_crash: llm=ok 59.9s prompt_tokens=950 output_tokens=161 cited=['D1', 'D2'] removed=[] error=
+container_restart: llm=ok 75.6s prompt_tokens=1054 output_tokens=307 cited=['D1', 'D2', 'D1', 'D2'] removed=[] error=
+database_failure: llm=ok 49.1s prompt_tokens=1010 output_tokens=169 cited=['D1', 'D2'] removed=[] error=
+cpu_pressure: llm=ok 66.2s prompt_tokens=1020 output_tokens=237 cited=['D1', 'D2'] removed=[] error=
+memory_pressure: llm=ok 60.9s prompt_tokens=1100 output_tokens=217 cited=['D1', 'D2', 'D1', 'D2'] removed=[] error=
+network_latency: llm=ok 59.1s prompt_tokens=1026 output_tokens=262 cited=['D1', 'D2', 'D1', 'D2'] removed=[] error=
+packet_loss: llm=ok 68.2s prompt_tokens=1059 output_tokens=334 cited=['D1', 'D2', 'D1', 'D2'] removed=[] error=
+invalid_config: llm=ok 54.1s prompt_tokens=1034 output_tokens=210 cited=['D1', 'D2'] removed=[] error=
+http_500: llm=ok 88.9s prompt_tokens=1035 output_tokens=534 cited=['D1', 'D2'] removed=[] error=
+readiness_failure: llm=ok 49.4s prompt_tokens=835 output_tokens=224 cited=['D1', 'D2', 'D1', 'D2'] removed=[] error=
+D:\New\Projects\RootCause Copilot\reports\evaluations\rag_evaluation.md

@@ -1,0 +1,335 @@
+{
+  "summary": {
+    "runtimes": [
+      "local"
+    ],
+    "fault_runs": 11,
+    "detected": 11,
+    "missed": 0,
+    "invalid_or_failed": 0,
+    "mean_detection_delay_seconds": 14.155,
+    "median_detection_delay_seconds": 14.191,
+    "control_runs": 1,
+    "false_positives": 0,
+    "false_positive_rate": 0.0,
+    "modes": [
+      {
+        "mode": "rules",
+        "model": null,
+        "analysed": 11,
+        "injected": 11,
+        "top1_correct": 11,
+        "top3_correct": 11,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.945,
+        "mean_analysis_seconds": 0.026,
+        "mean_time_to_diagnosis_seconds": 14.181
+      }
+    ],
+    "per_scenario": [
+      {
+        "scenario": "container_restart",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "cpu_pressure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "database_failure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "http_500",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          }
+        }
+      },
+      {
+        "scenario": "invalid_config",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "memory_pressure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "network_latency",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "packet_loss",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "pod_crash",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "readiness_failure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "95152898-17d2-41e6-b7a0-e4001a3e282b",
+      "scenario": "readiness_failure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 5.537584,
+      "diagnosis_time_s": 0.013
+    },
+    {
+      "id": "c10ee924-130a-47c5-b6cc-8aaf2eeeb590",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "app_crash",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.878055,
+      "diagnosis_time_s": 0.031
+    },
+    {
+      "id": "07d52532-eaf0-4ad4-9ea2-9cf8feecebe0",
+      "scenario": "invalid_config",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "network_latency",
+        "app_crash",
+        "packet_loss"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 3.377046,
+      "diagnosis_time_s": 0.038
+    },
+    {
+      "id": "b6578b1b-b27a-4063-82c2-a0c07d511f19",
+      "scenario": "packet_loss",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.4,
+      "detection_delay_s": 20.803114,
+      "diagnosis_time_s": 0.019
+    },
+    {
+      "id": "a3684560-f4ad-4cdf-9523-0712e343514d",
+      "scenario": "network_latency",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 14.190577,
+      "diagnosis_time_s": 0.017
+    },
+    {
+      "id": "b011e29e-7362-48f3-9a6b-1e53ac2afa6f",
+      "scenario": "memory_pressure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion",
+        "packet_loss"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.296771,
+      "diagnosis_time_s": 0.014
+    },
+    {
+      "id": "b30932a6-37a3-4566-924c-1fd3023c7e5e",
+      "scenario": "cpu_pressure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.257722,
+      "diagnosis_time_s": 0.018
+    },
+    {
+      "id": "4ebe6ca6-fcae-4774-9ef9-28d2f4fcf5b8",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "app_crash",
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.180641,
+      "diagnosis_time_s": 0.029
+    },
+    {
+      "id": "c2b4d564-d7ee-4739-bcbd-685f32abaa59",
+      "scenario": "container_restart",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash",
+        "network_latency",
+        "packet_loss"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 5.541596,
+      "diagnosis_time_s": 0.021
+    },
+    {
+      "id": "f4144189-3497-4075-950a-b89bfbd9b1ec",
+      "scenario": "pod_crash",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 12.494474,
+      "diagnosis_time_s": 0.039
+    },
+    {
+      "id": "722e64a2-0954-4f30-9c41-320bd4238db4",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 32.149464,
+      "diagnosis_time_s": 0.046
+    }
+  ]
+}

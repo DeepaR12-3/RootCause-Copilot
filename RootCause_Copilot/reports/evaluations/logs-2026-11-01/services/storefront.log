@@ -1,0 +1,138 @@
+{"ts": "2026-11-01T07:14:32.300311+00:00", "level": "INFO", "service": "storefront", "message": "service started"}
+{"ts": "2026-11-01T07:15:13.038820+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "f20e8e74b78cb74c982d57f1ad90806d"}
+{"ts": "2026-11-01T07:15:14.806314+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "ccfc11b81606a7cf9f7d16e95ce1c611"}
+{"ts": "2026-11-01T07:15:18.904449+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "af489a32c32852be3c533d704267a3b5"}
+{"ts": "2026-11-01T07:15:20.672273+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "2c2c4e06dc717f0e1495698c120c1c05"}
+{"ts": "2026-11-01T07:15:22.964142+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "4cd3acb36dad0960d22f7b689b0dcdf3"}
+{"ts": "2026-11-01T07:15:24.157804+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "56f0debc84763cf4874f3232b44d22db"}
+{"ts": "2026-11-01T07:15:24.737364+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "155482ae113370451602175a28c43e75"}
+{"ts": "2026-11-01T07:15:25.310046+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "060bc5782f8565cc7f50fbc16dfd00a8"}
+{"ts": "2026-11-01T07:15:26.458553+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "32c6b3eaa1ba6eddbfd8696399d3c0de"}
+{"ts": "2026-11-01T07:15:28.311495+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "949289d1d5b6bc456a5f864d4fbe5044"}
+{"ts": "2026-11-01T07:15:30.685218+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "17de22fe54bfcf4ba2c353c85fea2764"}
+{"ts": "2026-11-01T07:15:31.951056+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "6be499cce69b12e09412f38052850812"}
+{"ts": "2026-11-01T07:15:33.284018+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "fd5a425ead206a2aa2f7d4cf86d123e8"}
+{"ts": "2026-11-01T07:15:34.451003+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "ff50226344289ed9241e4cef57888619"}
+{"ts": "2026-11-01T07:15:37.013058+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "4cb10f67db3035d30638c8b3bfed1da2"}
+{"ts": "2026-11-01T07:15:45.923002+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "1e5d107e1581425038813754892c9192"}
+{"ts": "2026-11-01T07:15:47.730740+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "9353dd3bfcc5b6d1624f859616cf56a5"}
+{"ts": "2026-11-01T07:15:48.336097+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "84d224cdfd2afd021f1abe5d64d77df6"}
+{"ts": "2026-11-01T07:15:50.935772+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "9037afe49b4b0521b98259471bb0ecf1"}
+{"ts": "2026-11-01T07:15:58.350952+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "7be9ce30e4be72a5699d7264159cda52"}
+{"ts": "2026-11-01T07:15:59.512748+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "605d85a559982f6704c1398c3d06b325"}
+{"ts": "2026-11-01T07:16:04.509664+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "a60c0784dcc4fcb70b1e169e60005f8a"}
+{"ts": "2026-11-01T07:16:05.133224+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "ae68cb68388ffa1e3854c91807e17796"}
+{"ts": "2026-11-01T07:16:05.731454+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "5b5951bfcb1bdc6516146188775514be"}
+{"ts": "2026-11-01T07:33:40.106619+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "939dcfe26ed356f7334386f6d861753b"}
+{"ts": "2026-11-01T07:33:42.787419+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "40dcdadceb6192bdab018008b1e14ea7"}
+{"ts": "2026-11-01T07:36:37.100023+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "7e5b7f3dbc290c925f455b83a2249a34"}
+{"ts": "2026-11-01T07:36:40.998268+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "59ba1bb96b5ce2776b221339f9dc66db"}
+{"ts": "2026-11-01T07:36:47.252786+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "38d94ddd639c18063c0020738a96a136"}
+{"ts": "2026-11-01T07:36:49.435724+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "1f400cd0a168b38806709b94609c3b8c"}
+{"ts": "2026-11-01T07:36:53.775953+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "9db1979720156c09f0a7780c58b495d7"}
+{"ts": "2026-11-01T07:36:57.512432+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "706847e93fe58a4d21824183c7befbf5"}
+{"ts": "2026-11-01T07:37:00.727080+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "790abfbc562bd359890c74657f49157f"}
+{"ts": "2026-11-01T07:37:04.520536+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "060f89b53d42584273743b5b7ac5ca5e"}
+{"ts": "2026-11-01T07:37:07.149277+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "bc1c9db09a09cbc4cc63392b1ec9dae6"}
+{"ts": "2026-11-01T07:37:09.779048+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "e701127d7b28866b7fb084bb645c9720"}
+{"ts": "2026-11-01T07:37:12.427947+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "ae0b8375e39b316da15c4b14810f1769"}
+{"ts": "2026-11-01T07:37:15.125479+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "c8c4cbd3349575c20b9c3056091ac06a"}
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+{"ts": "2026-11-01T07:39:23.756460+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "480311ce761cfd38ca9ed63caa2cfb1e"}
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+{"ts": "2026-11-01T07:39:25.772171+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "1e2d799e3105042584780ff0e6f8b651"}
+{"ts": "2026-11-01T07:39:27.828120+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "77767c9298fcf5251d0248cf060fa029"}
+{"ts": "2026-11-01T07:39:29.850327+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "5b545a4a6a59627b7f8dce09a399948c"}
+{"ts": "2026-11-01T07:39:31.885848+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "3a260af012231682f9bd4b06cdbbf07c"}
+{"ts": "2026-11-01T07:39:33.932290+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "d81fa2b01229a893f2b683d6d2c5c912"}
+{"ts": "2026-11-01T07:39:35.937526+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "6e8db26c810094f71ecb79879d0e716f"}
+{"ts": "2026-11-01T07:39:37.985707+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "f47bfe5712fa4c5d7db32c0ebb8e8dac"}
+{"ts": "2026-11-01T07:39:40.025835+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "160635ec236e7ef07bcd11bee819adfc"}
+{"ts": "2026-11-01T07:39:42.069168+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "c1c70fd2c80d743a97cfede65907f2f9"}
+{"ts": "2026-11-01T07:39:44.126019+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "ac8413c84fb7d0d112b8acb153b04d99"}
+{"ts": "2026-11-01T07:39:46.158816+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "ebbd0786d08962550c50375ec4a63aed"}
+{"ts": "2026-11-01T07:39:48.200017+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "7732242383aaf34ec1b40bf833947cbc"}
+{"ts": "2026-11-01T07:39:50.240420+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "325ebca9450ce502e8469eb49b9f574f"}
+{"ts": "2026-11-01T07:39:52.250892+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "320c86ef74a0b827376907e4391ca2dc"}
+{"ts": "2026-11-01T07:39:54.270233+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "30fb1bb8a68b4a389886bfe7197c2837"}
+{"ts": "2026-11-01T07:39:56.298714+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "869429592e08a6e4321403130426d841"}
+{"ts": "2026-11-01T07:39:58.341868+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "713e3e12bb8d4383261b0d490d4aa2ca"}
+{"ts": "2026-11-01T07:40:00.376789+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "ada0f606ee14f5d4858ca054b7e78d1f"}
+{"ts": "2026-11-01T07:40:02.442181+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "e9f1dfd37096649bd7c7d97001d41db2"}
+{"ts": "2026-11-01T07:40:04.496385+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "dac5964c506deffa8ce8147c6dc31fcd"}
+{"ts": "2026-11-01T07:40:06.503864+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "85d247f792a6451452ad2027723b730c"}
+{"ts": "2026-11-01T07:40:08.526680+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "7dc7b2ec340378f30140f954cc663663"}
+{"ts": "2026-11-01T07:40:10.560818+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "56a44dd07b59652f0e1c8cc8315a8159"}
+{"ts": "2026-11-01T07:40:12.580545+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "a7d3bdd4befad0233d1e3856c170ce6a"}
+{"ts": "2026-11-01T07:45:42.731304+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "0cb11d9d07b9cc4e4dab1c3279af66ea"}
+{"ts": "2026-11-01T07:45:44.755545+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "d881275ec3a855743c0a27a9a3f04b1a"}
+{"ts": "2026-11-01T07:45:46.771091+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "e84810a284282dcdb5c8763d1a9fae27"}
+{"ts": "2026-11-01T07:45:48.788355+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "dec3e4f84881c395463b5786ae52f1f8"}
+{"ts": "2026-11-01T07:51:32.221576+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "cf25b4e36beaa57a28bd466619601802"}
+{"ts": "2026-11-01T07:51:34.862233+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: no response before timeout", "trace_id": "3d8be4f2b69f747c01a1be62cdee277c"}
+{"ts": "2026-11-01T07:51:37.468303+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "63d110a51c496920f7e6b83f46c70624"}
+{"ts": "2026-11-01T07:51:39.491224+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "e64f76b0ed3a8f06133d3f82cfe5aef1"}
+{"ts": "2026-11-01T07:51:42.116780+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "5251245129724aad654305178008bcc4"}
+{"ts": "2026-11-01T07:51:44.132559+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "354661e149bd818a4ae646c9767dde46"}
+{"ts": "2026-11-01T07:51:48.207799+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "e6932ffd99a4be638afa5231598f9f3b"}
+{"ts": "2026-11-01T07:51:51.423884+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "f5281bff88ca33ce60e903d81fa3b926"}
+{"ts": "2026-11-01T07:51:54.585126+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "bc277547a752b6382460e687184188de"}
+{"ts": "2026-11-01T07:51:56.652343+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: no response before timeout", "trace_id": "5f7ad7613b949019e452a907ee00cea0"}
+{"ts": "2026-11-01T07:51:58.665977+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "faf541c3271396f10848da266bf76383"}
+{"ts": "2026-11-01T07:52:00.662287+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "ecd6e1fea0f6fdbcc24c2d21b89f78d9"}
+{"ts": "2026-11-01T07:52:07.545534+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: no response before timeout", "trace_id": "24fb98ab5af36cc9c3ae0ec34eb931fd"}
+{"ts": "2026-11-01T07:52:09.536930+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "1827492fd6370dbda9a09c447a554a95"}
+{"ts": "2026-11-01T07:52:11.547494+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "2883bda972ef0d2fa2481dbcd1c28dd5"}
+{"ts": "2026-11-01T07:52:14.849951+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "1e9cd0415768bf43e69ca22cf1e0484a"}
+{"ts": "2026-11-01T07:52:16.873037+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "0e87d66caef920a4646ed66c8e2d7a1f"}
+{"ts": "2026-11-01T07:52:20.171636+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "7f2d6b7d15cad10997b6ad8f7be09a46"}
+{"ts": "2026-11-01T07:52:23.463247+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: no response before timeout", "trace_id": "18038e0b49b928c116e119e20953b360"}
+{"ts": "2026-11-01T07:54:37.719834+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "77829a315699fa0998bf1f18f86ddf40"}
+{"ts": "2026-11-01T07:54:40.530941+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "1cd468687171a359e584d65ee637228a"}
+{"ts": "2026-11-01T07:54:42.589287+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "26f9d0b0f6cf80a562e4db1b0b094968"}
+{"ts": "2026-11-01T07:54:44.751155+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "a90b911c26e0d1602f8e43161bb326a7"}
+{"ts": "2026-11-01T07:54:47.387127+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "bd33d41a9bf4de3253a7b4d752dc7fae"}
+{"ts": "2026-11-01T07:54:50.139300+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "6bc7839dddbaf603276b07a7b7b3e37a"}
+{"ts": "2026-11-01T07:54:52.788574+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "f4dd8385d6b6bae880e01573afebd215"}
+{"ts": "2026-11-01T07:54:54.935845+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "c2d80b15863fda53c1ef86ab9cc77f9f"}
+{"ts": "2026-11-01T07:54:56.999731+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "c95cd84f1c7f591880911eebf976b8fc"}
+{"ts": "2026-11-01T07:54:59.054367+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "f766d7c10e776e89d286371ce90d0a07"}
+{"ts": "2026-11-01T07:55:01.137069+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "765b8b5dbe962e0cc5f0de96be255048"}
+{"ts": "2026-11-01T07:55:03.213179+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "6a314fd45c6538141f4a41f4f6c16757"}
+{"ts": "2026-11-01T07:55:05.281986+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "0bb260134115f85a8580beac77e5cdf6"}
+{"ts": "2026-11-01T07:55:09.011111+00:00", "level": "ERROR", "service": "storefront", "message": "request to payment timed out: ", "trace_id": "641dff5dfbaa92a43eb320fb9d29be10"}
+{"ts": "2026-11-01T07:57:21.350901+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "b10206be2265332d26c85e4f871b1771"}
+{"ts": "2026-11-01T07:57:26.144638+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "c4ba14a315b0f4a6bdfafbd9c094ced7"}
+{"ts": "2026-11-01T07:57:27.274628+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "728a5254e590cf07b89b8c946d842114"}
+{"ts": "2026-11-01T07:57:29.099869+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "7ab733b1947095327caf5dee6a5f6ec9"}
+{"ts": "2026-11-01T07:57:29.672831+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "4244d676621630e5d7014334f7ccc508"}
+{"ts": "2026-11-01T07:57:30.829290+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "ea7fc6efc343bd55654766e85f349242"}
+{"ts": "2026-11-01T07:57:35.053679+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "47398e1b2c7663c5d91fc325eb10344a"}
+{"ts": "2026-11-01T07:57:35.622964+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "89b50b25c5afc8e11be56b9a51c153ea"}
+{"ts": "2026-11-01T07:57:37.308528+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "d3332782f35045d7a8e3565aea641a16"}
+{"ts": "2026-11-01T07:57:43.265066+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "2b71419f8243cddf24e58a87681d3420"}
+{"ts": "2026-11-01T07:57:45.590130+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "7344d9b182fa11265f5b183b8c2a65ea"}
+{"ts": "2026-11-01T07:57:46.741005+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "806279c129f3b43a818aa39749f481b1"}
+{"ts": "2026-11-01T07:57:52.426935+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "356b0a101ad775e869da875b0e62b542"}
+{"ts": "2026-11-01T07:57:52.997683+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "848a5dbd9c8c0c6249bc1729500822f9"}
+{"ts": "2026-11-01T07:57:54.695598+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "5c0d0d0aa02156ae438e63d019791978"}
+{"ts": "2026-11-01T07:57:57.292147+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "a51bc3332d221aa8e00bf8ae0d16fed7"}
+{"ts": "2026-11-01T07:57:58.434309+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "f9c9f29ade47a64851b9a306723112ae"}
+{"ts": "2026-11-01T07:58:01.936497+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "a6164d12cd513366360110b0a960cf8b"}
+{"ts": "2026-11-01T07:58:07.800011+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "2aaca7f6ad97addccad6bd71435e2069"}
+{"ts": "2026-11-01T07:58:10.719956+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "73e0ac87cf4f64740a8f5ac0c625389f"}
+{"ts": "2026-11-01T07:58:11.956933+00:00", "level": "ERROR", "service": "storefront", "message": "payment returned HTTP 500 for /pay", "trace_id": "e4b8ad3c5421e379fee614bf2cdcce5d"}

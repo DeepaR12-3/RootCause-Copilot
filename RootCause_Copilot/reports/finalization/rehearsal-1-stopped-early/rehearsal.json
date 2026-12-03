@@ -1,0 +1,52 @@
+{
+  "at": "2026-11-01T14:09:14.236Z",
+  "browser": "Google Chrome, headless",
+  "runtime": "local",
+  "total_seconds": 235.3,
+  "summary": {
+    "incident_id": "43071e96-6c18-414c-9fe4-db4e5a66f9a5",
+    "detection_on_screen_seconds": 22.1,
+    "rules_top_cause": "db_unavailable",
+    "rules_support": "strong",
+    "remediation_result": "{ \"reachable\": true, \"host\": \"127.0.0.1\", \"port\": 5434 }"
+  },
+  "steps": [
+    {
+      "at_seconds": 9,
+      "name": "1. Overview starts healthy",
+      "pass": false,
+      "detail": "1 open, 5/5 healthy"
+    },
+    {
+      "at_seconds": 108.4,
+      "name": "2. Fault lab stopped the shop database",
+      "pass": true,
+      "detail": "batch b8cd07dc-a119-42af-bef8-f32361b0c730"
+    },
+    {
+      "at_seconds": 130.5,
+      "name": "3. Incident appeared on screen with no reload",
+      "pass": true,
+      "detail": "Service unavailable on shop-db, critical, 22.1 s after injection"
+    },
+    {
+      "at_seconds": 167.5,
+      "name": "4. Rules name the injected cause first",
+      "pass": true,
+      "detail": "db_unavailable, strong evidence, 56 ms"
+    },
+    {
+      "at_seconds": 175.7,
+      "name": "5. Read-only database check ran after approval",
+      "pass": true,
+      "detail": "{ \"reachable\": true, \"host\": \"127.0.0.1\", \"port\": 5434 }"
+    },
+    {
+      "at_seconds": 217.2,
+      "name": "Rehearsal stopped early",
+      "pass": false,
+      "detail": "fetch failed"
+    }
+  ],
+  "problems": []
+}

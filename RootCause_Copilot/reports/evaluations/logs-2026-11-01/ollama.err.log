@@ -1,0 +1,18 @@
+time=2026-11-01T12:52:47.794+05:30 level=INFO source=routes.go:2474 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:D:\\New\\Projects\\RootCause Copilot\\.local\\ollama-models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES:]"
+time=2026-11-01T12:52:47.799+05:30 level=INFO source=routes.go:2476 msg="Ollama cloud disabled: false"
+time=2026-11-01T12:52:47.802+05:30 level=INFO source=images.go:1033 msg="total blobs: 0"
+time=2026-11-01T12:52:47.805+05:30 level=INFO source=images.go:1042 msg="total unused blobs removed: 0"
+time=2026-11-01T12:52:47.807+05:30 level=INFO source=routes.go:2536 msg="Listening on 127.0.0.1:11434 (version 0.40.13)"
+time=2026-11-01T12:52:47.817+05:30 level=INFO source=runner.go:60 msg="discovering available GPUs..."
+time=2026-11-01T12:52:49.225+05:30 level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=3h52m56.980760756s consecutive_failures=0
+time=2026-11-01T12:52:58.701+05:30 level=INFO source=runner.go:405 msg="dropping integrated GPU; to enable, set OLLAMA_IGPU_ENABLE=1" id=0 library=Vulkan compute=0.0 name=Vulkan0 description="Intel(R) HD Graphics 620" pci_id=""
+time=2026-11-01T12:52:58.704+05:30 level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="7.8 GiB" available="756.7 MiB"
+time=2026-11-01T12:52:58.704+05:30 level=INFO source=routes.go:2586 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+time=2026-11-01T12:57:37.228+05:30 level=INFO source=download.go:182 msg="downloading 74701a8c35f6 in 14 100 MB part(s)"
+time=2026-11-01T13:02:35.432+05:30 level=INFO source=download.go:182 msg="downloading 966de95ca8a6 in 1 1.4 KB part(s)"
+time=2026-11-01T13:02:36.509+05:30 level=INFO source=download.go:182 msg="downloading fcc5a6bec9da in 1 7.7 KB part(s)"
+time=2026-11-01T13:02:37.575+05:30 level=INFO source=download.go:182 msg="downloading a70ff7e570d9 in 1 6.0 KB part(s)"
+time=2026-11-01T13:02:46.527+05:30 level=INFO source=download.go:182 msg="downloading 183715c43589 in 10 100 MB part(s)"
+time=2026-11-01T13:07:05.425+05:30 level=INFO source=download.go:182 msg="downloading 66b9ea09bd5b in 1 68 B part(s)"
+time=2026-11-01T13:07:06.771+05:30 level=INFO source=download.go:182 msg="downloading eb4402837c78 in 1 1.5 KB part(s)"
+time=2026-11-01T13:07:08.411+05:30 level=INFO source=download.go:182 msg="downloading 832dd9e00a68 in 1 11 KB part(s)"

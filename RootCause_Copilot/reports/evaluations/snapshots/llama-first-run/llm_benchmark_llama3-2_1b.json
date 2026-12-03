@@ -1,0 +1,117 @@
+[
+  {
+    "model": "llama3.2:1b",
+    "scenario": "database_failure",
+    "expected": "db_unavailable",
+    "incident": "Service unavailable on shop-db",
+    "at": "2026-11-01T08:22:19.634624+00:00",
+    "prompt_chars": 2297,
+    "free_ram_before_gb": 1.52,
+    "ok": true,
+    "total_seconds": 67.4,
+    "load_seconds": 8.64,
+    "prompt_seconds": 20.77,
+    "generate_seconds": 37.24,
+    "prompt_tokens": 802,
+    "output_tokens": 272,
+    "generate_tokens_per_second": 7.3,
+    "model_said_undetermined": true,
+    "hypotheses_returned": 3,
+    "hypotheses_accepted": 0,
+    "citations_removed": [
+      "E1: Pod payment: status Running, ready=True, restarts=4; last exit: code 1, reason Error, at 2026-11-01T07:36:58.368858+00:00",
+      "E2: Pod shop-db: status Stopped, ready=False, restarts=0",
+      "E9: Pod storefront: status Running, ready=True, restarts=0"
+    ],
+    "hypotheses_removed": [
+      {
+        "cause": "pod_terminated",
+        "reason": "no valid evidence citation"
+      },
+      {
+        "cause": "app_crash",
+        "reason": "no valid evidence citation"
+      },
+      {
+        "cause": "dependency_failure",
+        "reason": "no valid evidence citation"
+      }
+    ],
+    "predicted": [],
+    "top1_correct": false,
+    "top3_correct": false,
+    "raw_output": "{\n  \"undetermined\": true,\n  \"hypotheses\": [\n    {\n      \"cause\": \"pod_terminated\",\n      \"explanation\": \"Pod payment: status Running, ready=True, restarts=4; last exit: code 1, reason Error, at 2026-11-01T07:36:58.368858+00:00\",\n      \"evidence\": [\n        \"E1: Pod payment: status Running, ready=True, restarts=4; last exit: code 1, reason Error, at 2026-11-01T07:36:58.368858+00:00\"\n      ]\n    },\n    {\n      \"cause\": \"app_crash\",\n      \"explanation\": \"Pod shop-db: status Stopped, ready=False, restarts=0\",\n      \"evidence\": [\n        \"E2: Pod shop-db: status Stopped, ready=False, restarts=0\"\n      ]\n    },\n    {\n      \"cause\": \"dependency_failure\",\n      \"explanation\": \"Pod storefront: status Running, ready=True, restarts=0\",\n      \"evidence\": [\n        \"E9: Pod storefront: status Running, ready=True, restarts=0\"\n      ]\n    }\n  ]\n}",
+    "peak_ollama_ram_gb": 0.03,
+    "lowest_free_ram_gb": 0.35,
+    "unloaded": true,
+    "unload_wait_seconds": 0.5
+  },
+  {
+    "model": "llama3.2:1b",
+    "scenario": "memory_pressure",
+    "expected": "memory_exhaustion",
+    "incident": "Container OOMKilled on inventory",
+    "at": "2026-11-01T08:23:28.076253+00:00",
+    "prompt_chars": 2502,
+    "free_ram_before_gb": 2.01,
+    "ok": true,
+    "total_seconds": 68.4,
+    "load_seconds": 5.44,
+    "prompt_seconds": 24.28,
+    "generate_seconds": 38.14,
+    "prompt_tokens": 880,
+    "output_tokens": 254,
+    "generate_tokens_per_second": 6.7,
+    "model_said_undetermined": true,
+    "hypotheses_returned": 3,
+    "hypotheses_accepted": 3,
+    "citations_removed": [],
+    "hypotheses_removed": [],
+    "predicted": [
+      "pod_terminated",
+      "app_crash",
+      "memory_exhaustion"
+    ],
+    "top1_correct": false,
+    "top3_correct": true,
+    "raw_output": "{\n  \"undetermined\": true,\n  \"hypotheses\": [\n    {\n      \"cause\": \"pod_terminated\",\n      \"explanation\": \"Pod inventory: status Running, ready=True, restarts=1; last exit: code 137, reason OOMKilled, at 2026-11-01T07:45:40.679630+00:00\",\n      \"evidence\": [\n        \"E1\",\n        \"E4\"\n      ]\n    },\n    {\n      \"cause\": \"app_crash\",\n      \"explanation\": \"Pod payment: status Running, ready=True, restarts=4; last exit: code 1, reason Error, at 2026-11-01T07:36:58.368858+00:00\",\n      \"evidence\": [\n        \"E2\",\n        \"E6\"\n      ]\n    },\n    {\n      \"cause\": \"memory_exhaustion\",\n      \"explanation\": \"OOMKilling: Memory 183 MiB exceeded limit 180 MiB; container killed\",\n      \"evidence\": [\n        \"E3\",\n        \"E5\"\n      ]\n    }\n  ]\n}",
+    "peak_ollama_ram_gb": 0.03,
+    "lowest_free_ram_gb": 0.39,
+    "unloaded": true,
+    "unload_wait_seconds": 0.9
+  },
+  {
+    "model": "llama3.2:1b",
+    "scenario": "network_latency",
+    "expected": "network_latency",
+    "incident": "High response latency on storefront",
+    "at": "2026-11-01T08:24:38.048285+00:00",
+    "prompt_chars": 2373,
+    "free_ram_before_gb": 2.01,
+    "ok": true,
+    "total_seconds": 76.1,
+    "load_seconds": 7.03,
+    "prompt_seconds": 26.02,
+    "generate_seconds": 41.12,
+    "prompt_tokens": 836,
+    "output_tokens": 276,
+    "generate_tokens_per_second": 6.7,
+    "model_said_undetermined": true,
+    "hypotheses_returned": 3,
+    "hypotheses_accepted": 3,
+    "citations_removed": [],
+    "hypotheses_removed": [],
+    "predicted": [
+      "pod_terminated",
+      "app_crash",
+      "memory_exhaustion"
+    ],
+    "top1_correct": false,
+    "top3_correct": false,
+    "raw_output": "{\n  \"undetermined\": true,\n  \"hypotheses\": [\n    {\n      \"cause\": \"pod_terminated\",\n      \"explanation\": \"Pod inventory E1 shows that the pod was terminated externally, which could cause high response latency. Pod storefront logs E3 show a ConnectionResetError, which could be related to the pod termination. Pod inventory E6 shows that the pod was terminated, which could cause memory exhaustion.\",\n      \"evidence\": [\n        \"E1\",\n        \"E3\",\n        \"E6\"\n      ]\n    },\n    {\n      \"cause\": \"app_crash\",\n      \"explanation\": \"App crash could cause high response latency. Metrics for storefront E6 shows high latency, which could be related to the app crash. Pod inventory E1 shows that the pod was terminated, which could cause memory exhaustion.\",\n      \"evidence\": [\n        \"E1\",\n        \"E6\"\n      ]\n    },\n    {\n      \"cause\": \"memory_exhaustion\",\n      \"explanation\": \"Pod inventory E1 shows that the pod was terminated, which could cause memory exhaustion. Metrics for inventory E6 shows high memory usage, which could be related to memory exhaustion.\",\n      \"evidence\": [\n        \"E1\",\n        \"E6\"\n      ]\n    }\n  ]\n}",
+    "peak_ollama_ram_gb": 0.03,
+    "lowest_free_ram_gb": 0.63,
+    "unloaded": true,
+    "unload_wait_seconds": 0.8
+  }
+]

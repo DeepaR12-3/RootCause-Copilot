@@ -1,0 +1,33 @@
+{"ts": "2026-11-01T07:32:18.022141+00:00", "level": "INFO", "logger": "app.main", "message": "Backend started, runtime=local"}
+{"ts": "2026-11-01T07:32:33.901075+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: High response latency on storefront"}
+{"ts": "2026-11-01T07:33:34.989254+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: High response latency on storefront"}
+{"ts": "2026-11-01T07:33:50.197606+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Service unavailable on payment"}
+{"ts": "2026-11-01T07:34:21.185316+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: Service unavailable on payment"}
+{"ts": "2026-11-01T07:35:07.249361+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: Service unavailable on payment"}
+{"ts": "2026-11-01T07:36:38.387125+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Container restart spike on payment"}
+{"ts": "2026-11-01T07:37:09.160214+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: CrashLoopBackOff on payment"}
+{"ts": "2026-11-01T07:38:55.794399+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: CrashLoopBackOff on payment"}
+{"ts": "2026-11-01T07:39:29.249631+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Service unavailable on shop-db"}
+{"ts": "2026-11-01T07:40:10.268178+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: Service unavailable on shop-db"}
+{"ts": "2026-11-01T07:41:56.531559+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: Service unavailable on shop-db"}
+{"ts": "2026-11-01T07:42:42.294409+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: High response latency on inventory"}
+{"ts": "2026-11-01T07:43:13.299853+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: High CPU usage on inventory"}
+{"ts": "2026-11-01T07:44:59.777534+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: High CPU usage on inventory"}
+{"ts": "2026-11-01T07:45:45.268193+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Container OOMKilled on inventory"}
+{"ts": "2026-11-01T07:46:16.344333+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: Container OOMKilled on inventory"}
+{"ts": "2026-11-01T07:48:33.005646+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: Container OOMKilled on inventory"}
+{"ts": "2026-11-01T07:48:48.247636+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: High response latency on storefront"}
+{"ts": "2026-11-01T07:49:19.057270+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: High response latency on storefront"}
+{"ts": "2026-11-01T07:51:05.311792+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: High response latency on storefront"}
+{"ts": "2026-11-01T07:51:50.857742+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Service connectivity failures on storefront"}
+{"ts": "2026-11-01T07:52:21.671787+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: HTTP 5xx error spike on storefront"}
+{"ts": "2026-11-01T07:54:07.946972+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: HTTP 5xx error spike on storefront"}
+{"ts": "2026-11-01T07:54:38.306496+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Container restart spike on payment"}
+{"ts": "2026-11-01T07:55:09.111187+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: CrashLoopBackOff on payment"}
+{"ts": "2026-11-01T07:56:55.453727+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: CrashLoopBackOff on payment"}
+{"ts": "2026-11-01T07:57:41.057620+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: HTTP 5xx error spike on payment"}
+{"ts": "2026-11-01T07:58:11.890836+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: HTTP 5xx error spike on payment"}
+{"ts": "2026-11-01T07:59:43.067943+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: HTTP 5xx error spike on payment"}
+{"ts": "2026-11-01T08:00:28.625354+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident opened: Readiness probe failing on inventory"}
+{"ts": "2026-11-01T08:00:59.289819+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Evidence frozen for: Readiness probe failing on inventory"}
+{"ts": "2026-11-01T08:01:59.995266+00:00", "level": "INFO", "logger": "app.detection.worker", "message": "Incident resolved: Readiness probe failing on inventory"}

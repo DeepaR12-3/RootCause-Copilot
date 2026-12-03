@@ -1,0 +1,12 @@
+PASS [16.5 s] 1. Overview starts healthy :: 0 open, 5/5 healthy
+PASS [19.3 s] 2. Fault lab stopped the shop database :: batch 458901af-c2c4-4413-b5f4-040dabaa65ba
+PASS [29.7 s] 3. Incident appeared on screen with no reload :: Service unavailable on shop-db, critical, 10.3 s after injection
+PASS [64.3 s] 4. Rules name the injected cause first :: db_unavailable, strong evidence, 20 ms
+PASS [68.8 s] 5. Read-only database check ran after approval :: { "reachable": true, "host": "127.0.0.1", "port": 5434 }
+PASS [132.1 s] 6. AI analysis finished; rules keep the top cause :: model status: ok, llama3.2:1b, 63.1 s
+PASS [202.1 s] 7. System recovered and the incident resolved itself :: open for 183 s, 5/5 healthy
+PASS [208.5 s] 8. Fault run recorded as detected :: delay 0.946786 s
+PASS [208.5 s] 9. No other incident opened during the demonstration
+FAIL [208.5 s] 10. No console errors or failed requests :: 500 http://127.0.0.1:8000/api/v1/evaluation/summary | error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+9 of 10 steps passed in 208.5 s

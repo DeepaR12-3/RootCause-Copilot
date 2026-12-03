@@ -1,0 +1,12 @@
+07:35:48Z free_ram=1.08GB WATCHING 2 runs already finished; at 2/11 container_restart
+07:37:22Z free_ram=1.21GB RUN scenario=container_restart status=detected delay_s=5.541596 notes=None
+07:40:17Z free_ram=1.04GB RUN scenario=database_failure status=detected delay_s=4.180641 notes=None
+07:43:28Z free_ram=0.63GB RUN scenario=cpu_pressure status=detected delay_s=18.257722 notes=None
+07:46:22Z free_ram=1.11GB RUN scenario=memory_pressure status=detected delay_s=19.296771 notes=None
+07:49:30Z free_ram=1.53GB RUN scenario=network_latency status=detected delay_s=14.190577 notes=None
+07:52:39Z free_ram=1.67GB RUN scenario=packet_loss status=detected delay_s=20.803114 notes=None
+07:55:17Z free_ram=1.63GB RUN scenario=invalid_config status=detected delay_s=3.377046 notes=None
+07:58:26Z free_ram=1.57GB RUN scenario=http_500 status=detected delay_s=19.878055 notes=None
+08:01:03Z free_ram=1.54GB RUN scenario=readiness_failure status=detected delay_s=5.537584 notes=None
+08:05:51Z free_ram=1.87GB WATCHING 12 runs already finished; at None/None None
+08:05:51Z free_ram=1.87GB BATCH_FINISHED {'running': False, 'batch_id': '05dca1f7-ca55-438b-b3da-da55e3200b85', 'finished_at': '2026-11-01T08:05:39.996397+00:00'}

@@ -1,0 +1,27 @@
+﻿
+ RUN  v2.1.8 D:/New/Projects/RootCause Copilot/frontend
+
+node.exe : stderr | src/App.test.tsx > RootCause dashboard > shows the related guide section apart from the 
+explanation, and no model citations
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (stderr | src/Ap...model citations:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. 
+You can use the `v7_startTransition` future flag to opt-in early. For more information, see 
+https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the 
+`v7_relativeSplatPath` future flag to opt-in early. For more information, see 
+https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/App.test.tsx (18 tests) 1511ms
+   ✓ RootCause dashboard > shows the related guide section apart from the explanation, and no model citations 390ms
+   ✓ RootCause dashboard > shows the server's message when login fails 309ms
+
+ Test Files  1 passed (1)
+      Tests  18 passed (18)
+   Start at  21:01:28
+   Duration  15.96s (transform 548ms, setup 1.08s, collect 4.72s, tests 1.51s, environment 5.32s, prepare 2.59s)
+

@@ -1,0 +1,19 @@
+08:52:57Z free_ram=2.35GB WATCHING 12 runs already finished; at 1/12 pod_crash
+08:53:29Z free_ram=2.34GB RUN scenario=pod_crash status=detected delay_s=0.360281 notes=None
+08:56:23Z free_ram=2.00GB RUN scenario=container_restart status=detected delay_s=4.752104 notes=None
+08:59:17Z free_ram=1.95GB RUN scenario=database_failure status=detected delay_s=6.123297 notes=None
+09:02:42Z free_ram=2.15GB RUN scenario=cpu_pressure status=detected delay_s=35.460259 notes=None
+09:05:52Z free_ram=2.17GB RUN scenario=memory_pressure status=detected delay_s=18.392584 notes=None
+09:09:01Z free_ram=2.23GB RUN scenario=network_latency status=detected delay_s=28.513843 notes=None
+09:12:09Z free_ram=2.10GB RUN scenario=packet_loss status=detected delay_s=20.233654 notes=None
+09:14:47Z free_ram=2.10GB RUN scenario=invalid_config status=detected delay_s=6.001311 notes=None
+09:17:56Z free_ram=2.07GB RUN scenario=http_500 status=detected delay_s=19.432513 notes=None
+09:21:05Z free_ram=2.09GB RUN scenario=readiness_failure status=detected delay_s=20.383997 notes=None
+09:23:00Z free_ram=2.32GB WATCHING 22 runs already finished; at 11/12 control
+09:25:37Z free_ram=2.17GB RUN scenario=control status=clean delay_s=None notes=None
+09:30:15Z free_ram=2.17GB RUN scenario=control_host_load status=clean delay_s=None notes=None
+09:30:15Z free_ram=2.17GB BATCH_FINISHED {'running': False, 'batch_id': 'cc1e01d4-7ce6-4a0a-93af-6b2cd0d5c715', 'finished_at': '2026-11-01T09:30:11.672071+00:00'}
+09:30:54Z free_ram=2.14GB WATCHING 24 runs already finished; at 1/2 control_host_load
+09:35:01Z free_ram=2.21GB RUN scenario=control_host_load status=clean delay_s=None notes=None
+09:39:38Z free_ram=2.16GB RUN scenario=control_host_load status=clean delay_s=None notes=None
+09:39:38Z free_ram=2.16GB BATCH_FINISHED {'running': False, 'batch_id': '9d5156f4-c91a-4632-8d39-ccdb1190b2b0', 'finished_at': '2026-11-01T09:39:32.370984+00:00'}

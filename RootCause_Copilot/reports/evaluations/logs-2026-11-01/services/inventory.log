@@ -1,0 +1,7 @@
+{"ts": "2026-11-01T07:45:48.736727+00:00", "level": "INFO", "service": "inventory", "message": "service started"}
+{"ts": "2026-11-01T08:00:25.974393+00:00", "level": "WARNING", "service": "inventory", "message": "readiness check failing: dependency warm-up not complete"}
+{"ts": "2026-11-01T08:00:32.171849+00:00", "level": "WARNING", "service": "inventory", "message": "readiness check failing: dependency warm-up not complete"}
+{"ts": "2026-11-01T08:00:38.338191+00:00", "level": "WARNING", "service": "inventory", "message": "readiness check failing: dependency warm-up not complete"}
+{"ts": "2026-11-01T08:00:44.566950+00:00", "level": "WARNING", "service": "inventory", "message": "readiness check failing: dependency warm-up not complete"}
+{"ts": "2026-11-01T08:00:50.708910+00:00", "level": "WARNING", "service": "inventory", "message": "readiness check failing: dependency warm-up not complete"}
+{"ts": "2026-11-01T08:00:56.908663+00:00", "level": "WARNING", "service": "inventory", "message": "readiness check failing: dependency warm-up not complete"}

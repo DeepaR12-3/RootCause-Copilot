@@ -1,0 +1,27 @@
+# Everything machine-local: venv, caches, models, databases, downloaded tools
+.local/
+.venv/
+.env
+
+# Generated data
+data/vector_index/
+reports/tests/*.xml
+reports/screenshots/*.tmp.png
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db

@@ -1,0 +1,571 @@
+{
+  "at": "2026-11-01T13:49:38.013Z",
+  "browser": "Google Chrome, headless, driven by playwright-core",
+  "checks": [
+    {
+      "area": "auth",
+      "name": "signed-out visitor is sent to the login page",
+      "pass": true,
+      "detail": "http://127.0.0.1:8000/login"
+    },
+    {
+      "area": "states",
+      "name": "wrong password shows the server's message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "auth",
+      "name": "correct login opens the dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "Overview: open-incident tile matches the API",
+      "pass": true,
+      "detail": "API open_total=0"
+    },
+    {
+      "area": "real data",
+      "name": "Overview: healthy count matches the API",
+      "pass": true,
+      "detail": "5 / 5"
+    },
+    {
+      "area": "real data",
+      "name": "Overview: resolved count matches the API",
+      "pass": true,
+      "detail": "API resolved_7d=27"
+    },
+    {
+      "area": "real data",
+      "name": "Overview: every service from the API is listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "Overview: runtime is shown as local",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Overview: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "sidebar: all 12 links are reachable at this height",
+      "pass": true,
+      "detail": "12 links"
+    },
+    {
+      "area": "states",
+      "name": "Active incidents: real empty state is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "created a labelled test incident through the API",
+      "pass": true,
+      "detail": "4956536c-7bd5-41df-a111-454fc736d509"
+    },
+    {
+      "area": "real data",
+      "name": "Active incidents: the new incident appears with no reload (live polling)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Active incidents: empty search says nothing matched",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "new incident's page opens, with its evidence frozen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "resolving through the API updates the open page with no reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "History: newest incidents from the API are listed",
+      "pass": true,
+      "detail": "5 of 5"
+    },
+    {
+      "area": "real data",
+      "name": "History: the test incident is listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "History: number of rows matches the API",
+      "pass": true,
+      "detail": "28 rows"
+    },
+    {
+      "area": "real data",
+      "name": "History: severity filter matches the API",
+      "pass": true,
+      "detail": "11 critical"
+    },
+    {
+      "area": "layout",
+      "name": "History: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "RCA: summary matches the API",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: section \"Confirmed facts\" is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: section \"Inferences\" is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: section \"Hypotheses, ranked\" is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: ranked hypotheses come from the API, in order",
+      "pass": true,
+      "detail": "pod_terminated"
+    },
+    {
+      "area": "rca",
+      "name": "RCA: no confidence percentage is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: every saved analysis can be chosen",
+      "pass": true,
+      "detail": "6 analyses"
+    },
+    {
+      "area": "layout",
+      "name": "RCA: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: choosing the rules analysis shows its result",
+      "pass": true,
+      "detail": "db_unavailable/strong"
+    },
+    {
+      "area": "rca",
+      "name": "RCA: choosing the llm-only analysis shows its result",
+      "pass": true,
+      "detail": "pod_terminated/weak"
+    },
+    {
+      "area": "rca",
+      "name": "RCA: an evidence item expands",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "rca",
+      "name": "RCA: dry run reports what would happen and changes nothing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "RCA evidence tab: item count matches the API",
+      "pass": true,
+      "detail": "22 items"
+    },
+    {
+      "area": "real data",
+      "name": "RCA timeline: entry count matches the API",
+      "pass": true,
+      "detail": "17 entries"
+    },
+    {
+      "area": "real data",
+      "name": "Evidence explorer: search matches the API",
+      "pass": true,
+      "detail": "4 items"
+    },
+    {
+      "area": "real data",
+      "name": "Evidence explorer: source filter matches the API",
+      "pass": true,
+      "detail": "4 items"
+    },
+    {
+      "area": "states",
+      "name": "Evidence explorer: empty result is explained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "metrics",
+      "name": "Metrics: chart lines are drawn from real data",
+      "pass": true,
+      "detail": "14 lines"
+    },
+    {
+      "area": "real data",
+      "name": "Metrics: API has real points for the chart",
+      "pass": true,
+      "detail": "61 points, query: sum by (service) (rate(http_requests_total[1m]))"
+    },
+    {
+      "area": "metrics",
+      "name": "Metrics: hovering shows a tooltip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "metrics",
+      "name": "Metrics: each chart has a table view",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Metrics: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Cluster health: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Logs: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Traces: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "Traces: selecting a trace shows its spans",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Knowledge base: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "Knowledge base: real semantic search returns the right guide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Fault lab: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Evaluation: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Evaluation: every mode in the accuracy chart has a label",
+      "pass": true,
+      "detail": "7 labels, 7 modes"
+    },
+    {
+      "area": "layout",
+      "name": "Evaluation: the details table fits without hidden columns at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "network",
+      "name": "status API answers in under 1.5 s with Ollama stopped",
+      "pass": true,
+      "detail": "0.97 s"
+    },
+    {
+      "area": "layout",
+      "name": "sidebar: all links are visible without scrolling at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "Settings: no sideways page scroll at 1280x590",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "real data",
+      "name": "Settings: audit log shows the verification's own actions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "console",
+      "name": "no console errors or warnings in normal use",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "console",
+      "name": "no uncaught page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "network",
+      "name": "no failed requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "network",
+      "name": "no 4xx or 5xx responses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "loading state is shown while data is on its way",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Overview: during a failure, it doesn't report no open incidents or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Overview: says the components and runtime are unavailable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Incident history: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Incident history: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Evidence explorer: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Evidence explorer: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Cluster health: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Cluster health: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Logs: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Logs: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Traces: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Traces: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Evaluation: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Evaluation: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Knowledge base: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Knowledge base: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Fault lab: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Fault lab: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Settings: API failure shows the error, and the page survives",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Settings: during a failure, it doesn't say the list is empty or keep loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Metrics: Prometheus failure is shown on every chart",
+      "pass": true,
+      "detail": "5 of 5"
+    },
+    {
+      "area": "states",
+      "name": "backend completely unreachable: a plain-language error shows, not a blank page",
+      "pass": true,
+      "detail": "Cannot reach the backend. Check that it is running."
+    },
+    {
+      "area": "states",
+      "name": "backend completely unreachable: it doesn't say the list is empty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "History: empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Metrics: empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "Evaluation: empty state invents no numbers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "states",
+      "name": "expired session returns to the login page",
+      "pass": true,
+      "detail": "http://127.0.0.1:8000/login"
+    },
+    {
+      "area": "layout",
+      "name": "full-hd (1920x1080): no sideways page scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "dark-laptop (1280x590): no sideways page scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "phone (390x844): no sideways page scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "area": "layout",
+      "name": "phone: the menu opens and navigates",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "problemsInNormalUse": {
+    "console": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  "unplannedIncidents": []
+}

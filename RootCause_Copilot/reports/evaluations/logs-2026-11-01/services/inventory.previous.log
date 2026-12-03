@@ -1,0 +1,34 @@
+{"ts": "2026-11-01T07:14:31.079641+00:00", "level": "INFO", "service": "inventory", "message": "service started"}
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+{"ts": "2026-11-01T07:39:24.276943+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "480311ce761cfd38ca9ed63caa2cfb1e"}
+{"ts": "2026-11-01T07:39:26.292955+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "1e2d799e3105042584780ff0e6f8b651"}
+{"ts": "2026-11-01T07:39:28.350771+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "77767c9298fcf5251d0248cf060fa029"}
+{"ts": "2026-11-01T07:39:30.403017+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "5b545a4a6a59627b7f8dce09a399948c"}
+{"ts": "2026-11-01T07:39:32.387042+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "3a260af012231682f9bd4b06cdbbf07c"}
+{"ts": "2026-11-01T07:39:34.432428+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "d81fa2b01229a893f2b683d6d2c5c912"}
+{"ts": "2026-11-01T07:39:36.483598+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "6e8db26c810094f71ecb79879d0e716f"}
+{"ts": "2026-11-01T07:39:38.516176+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "f47bfe5712fa4c5d7db32c0ebb8e8dac"}
+{"ts": "2026-11-01T07:39:40.554020+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "160635ec236e7ef07bcd11bee819adfc"}
+{"ts": "2026-11-01T07:39:42.604361+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "c1c70fd2c80d743a97cfede65907f2f9"}
+{"ts": "2026-11-01T07:39:44.623151+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "ac8413c84fb7d0d112b8acb153b04d99"}
+{"ts": "2026-11-01T07:39:46.690614+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "ebbd0786d08962550c50375ec4a63aed"}
+{"ts": "2026-11-01T07:39:48.717580+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "7732242383aaf34ec1b40bf833947cbc"}
+{"ts": "2026-11-01T07:39:50.731785+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "325ebca9450ce502e8469eb49b9f574f"}
+{"ts": "2026-11-01T07:39:52.768180+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "320c86ef74a0b827376907e4391ca2dc"}
+{"ts": "2026-11-01T07:39:54.789397+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "30fb1bb8a68b4a389886bfe7197c2837"}
+{"ts": "2026-11-01T07:39:56.822242+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "869429592e08a6e4321403130426d841"}
+{"ts": "2026-11-01T07:39:58.876086+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "713e3e12bb8d4383261b0d490d4aa2ca"}
+{"ts": "2026-11-01T07:40:00.911588+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "ada0f606ee14f5d4858ca054b7e78d1f"}
+{"ts": "2026-11-01T07:40:02.987965+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "e9f1dfd37096649bd7c7d97001d41db2"}
+{"ts": "2026-11-01T07:40:05.022105+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "dac5964c506deffa8ce8147c6dc31fcd"}
+{"ts": "2026-11-01T07:40:07.073764+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "85d247f792a6451452ad2027723b730c"}
+{"ts": "2026-11-01T07:40:09.049924+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "7dc7b2ec340378f30140f954cc663663"}
+{"ts": "2026-11-01T07:40:11.083782+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "56a44dd07b59652f0e1c8cc8315a8159"}
+{"ts": "2026-11-01T07:40:13.112901+00:00", "level": "ERROR", "service": "inventory", "message": "database connection failed: connection timeout expired", "trace_id": "a7d3bdd4befad0233d1e3856c170ce6a"}

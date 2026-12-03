@@ -1,0 +1,248 @@
+{
+ "grade_tune": {
+  "raw": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 10,
+   "valid": 10,
+   "relevant": 5,
+   "analyses_citing": 5,
+   "right_available": 10,
+   "right_cited": 3,
+   "gave_up": 5,
+   "positions": {
+    "D1": 2,
+    "D2": 3,
+    "D3": 5
+   }
+  },
+  "checked": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 9,
+   "valid": 9,
+   "relevant": 5,
+   "analyses_citing": 4,
+   "right_available": 10,
+   "right_cited": 3,
+   "gave_up": 6,
+   "positions": {
+    "D1": 2,
+    "D2": 3,
+    "D3": 4
+   }
+  }
+ },
+ "baseline_tune": {
+  "top": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 10,
+   "valid": 10,
+   "relevant": 9,
+   "analyses_citing": 10,
+   "right_available": 10,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {}
+  },
+  "all": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 28,
+   "valid": 28,
+   "relevant": 18,
+   "analyses_citing": 10,
+   "right_available": 10,
+   "right_cited": 10,
+   "gave_up": 0,
+   "positions": {}
+  }
+ },
+ "list_hold": {
+  "raw": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 20,
+   "valid": 20,
+   "relevant": 16,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {
+    "D1": 10,
+    "D2": 10
+   }
+  },
+  "checked": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 19,
+   "valid": 19,
+   "relevant": 16,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {
+    "D1": 9,
+    "D2": 10
+   }
+  }
+ },
+ "baseline_hold": {
+  "top": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 10,
+   "valid": 10,
+   "relevant": 9,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {}
+  },
+  "all": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 27,
+   "valid": 27,
+   "relevant": 17,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {}
+  }
+ },
+ "list_hold_reversed": {
+  "raw": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 20,
+   "valid": 20,
+   "relevant": 10,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {
+    "D1": 10,
+    "D2": 10
+   }
+  },
+  "checked": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 18,
+   "valid": 18,
+   "relevant": 10,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 9,
+   "gave_up": 0,
+   "positions": {
+    "D1": 8,
+    "D2": 10
+   }
+  }
+ },
+ "list_tune": {
+  "raw": {
+   "calls": 10,
+   "failed": 1,
+   "cited": 18,
+   "valid": 18,
+   "relevant": 13,
+   "analyses_citing": 9,
+   "right_available": 10,
+   "right_cited": 7,
+   "gave_up": 0,
+   "positions": {
+    "D1": 9,
+    "D2": 9
+   }
+  },
+  "checked": {
+   "calls": 10,
+   "failed": 1,
+   "cited": 18,
+   "valid": 18,
+   "relevant": 13,
+   "analyses_citing": 9,
+   "right_available": 10,
+   "right_cited": 7,
+   "gave_up": 0,
+   "positions": {
+    "D1": 9,
+    "D2": 9
+   }
+  }
+ },
+ "v3_hold": {
+  "raw": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 26,
+   "valid": 26,
+   "relevant": 13,
+   "analyses_citing": 10,
+   "right_available": 9,
+   "right_cited": 7,
+   "gave_up": 0,
+   "positions": {
+    "D1": 13,
+    "D2": 13
+   }
+  },
+  "checked": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 16,
+   "valid": 16,
+   "relevant": 13,
+   "analyses_citing": 8,
+   "right_available": 9,
+   "right_cited": 7,
+   "gave_up": 2,
+   "positions": {
+    "D1": 7,
+    "D2": 9
+   }
+  }
+ },
+ "v3_tune_reversed": {
+  "raw": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 30,
+   "valid": 30,
+   "relevant": 9,
+   "analyses_citing": 10,
+   "right_available": 10,
+   "right_cited": 6,
+   "gave_up": 0,
+   "positions": {
+    "D1": 15,
+    "D2": 15
+   }
+  },
+  "checked": {
+   "calls": 10,
+   "failed": 0,
+   "cited": 14,
+   "valid": 14,
+   "relevant": 9,
+   "analyses_citing": 9,
+   "right_available": 10,
+   "right_cited": 6,
+   "gave_up": 1,
+   "positions": {
+    "D1": 7,
+    "D2": 7
+   }
+  }
+ }
+}

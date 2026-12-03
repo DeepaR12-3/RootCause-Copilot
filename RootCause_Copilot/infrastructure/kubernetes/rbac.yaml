@@ -1,0 +1,113 @@
+# Least privilege, three separate identities:
+#   rootcause-investigator  reads state only; can't read Secrets or change anything
+#   rootcause-remediator    can only restart or scale Deployments in the shop namespace
+#   rootcause-faultlab      test-only rights for injecting faults into the shop namespace
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: rootcause-investigator
+  namespace: shop
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: investigator-read-only
+  namespace: shop
+rules:
+  - apiGroups: [""]
+    resources: [pods, pods/log, events, services, configmaps]
+    verbs: [get, list, watch]
+  - apiGroups: [apps]
+    resources: [deployments, replicasets]
+    verbs: [get, list, watch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: investigator-read-only
+  namespace: shop
+subjects:
+  - {kind: ServiceAccount, name: rootcause-investigator, namespace: shop}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: Role, name: investigator-read-only}
+---
+# Node health is cluster-scoped, so it needs a ClusterRole. It stays read-only and covers nodes
+# and namespaces only.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: rootcause-node-reader
+rules:
+  - apiGroups: [""]
+    resources: [nodes, namespaces]
+    verbs: [get, list]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: rootcause-node-reader
+subjects:
+  - {kind: ServiceAccount, name: rootcause-investigator, namespace: shop}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: ClusterRole, name: rootcause-node-reader}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: rootcause-remediator
+  namespace: shop
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: remediator-restricted
+  namespace: shop
+rules:
+  - apiGroups: [apps]
+    resources: [deployments]
+    resourceNames: [storefront, inventory, payment, shop-db]
+    verbs: [get, patch]
+  - apiGroups: [apps]
+    resources: [deployments/scale]
+    resourceNames: [storefront, inventory, payment]
+    verbs: [get, patch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: remediator-restricted
+  namespace: shop
+subjects:
+  - {kind: ServiceAccount, name: rootcause-remediator, namespace: shop}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: Role, name: remediator-restricted}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: rootcause-faultlab
+  namespace: shop
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: faultlab-test-only
+  namespace: shop
+rules:
+  - apiGroups: [""]
+    resources: [pods]
+    verbs: [get, list, delete]
+  - apiGroups: [""]
+    resources: [services/proxy]
+    resourceNames: ["storefront:8080", "inventory:8080", "payment:8080"]
+    verbs: [create, delete]
+  - apiGroups: [apps]
+    resources: [deployments, deployments/scale]
+    resourceNames: [storefront, inventory, payment, shop-db]
+    verbs: [get, patch]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: faultlab-test-only
+  namespace: shop
+subjects:
+  - {kind: ServiceAccount, name: rootcause-faultlab, namespace: shop}
+roleRef: {apiGroup: rbac.authorization.k8s.io, kind: Role, name: faultlab-test-only}

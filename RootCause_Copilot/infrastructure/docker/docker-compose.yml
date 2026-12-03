@@ -1,0 +1,55 @@
+# Platform containers for a machine with no local PostgreSQL. Uses the sample services from the
+# Minikube "rootcause" profile by joining its Docker network.
+# Run from the project root: docker compose -f infrastructure/docker/docker-compose.yml --env-file .env up -d
+name: rootcause-platform
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    command: ["postgres", "-c", "shared_buffers=32MB", "-c", "max_connections=30"]
+    environment:
+      POSTGRES_USER: rootcause
+      POSTGRES_PASSWORD: ${PLATFORM_DB_PASSWORD:?Set PLATFORM_DB_PASSWORD in .env}
+      POSTGRES_DB: rootcause
+    volumes:
+      - rootcause-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rootcause"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    mem_limit: 128m
+
+  backend:
+    build:
+      context: ../..
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      RUNTIME: kubernetes
+      KUBE_CONTEXT: rootcause
+      KUBECONFIG_PATH: /kube/config
+      DATABASE_URL: postgresql+psycopg://rootcause:${PLATFORM_DB_PASSWORD}@postgres:5432/rootcause
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
+      PROMETHEUS_URL: http://host.docker.internal:9090
+      JAEGER_URL: http://host.docker.internal:16686
+      OLLAMA_URL: http://host.docker.internal:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2:1b}
+      EMBEDDING_MODEL_DIR: /models/all-MiniLM-L6-v2
+      VECTOR_INDEX_DIR: /srv/data/vector_index
+    volumes:
+      - ../../.local/huggingface:/models:ro
+      - ../../.local/kube:/kube:ro
+      - rootcause-index:/srv/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:8000:8000"
+    mem_limit: 400m
+
+volumes:
+  rootcause-pg:
+  rootcause-index:

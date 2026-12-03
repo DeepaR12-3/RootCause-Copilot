@@ -1,0 +1,1 @@
+{"ts": "2026-11-01T07:54:57.302511+00:00", "level": "CRITICAL", "message": "invalid configuration: PAYMENT_TIMEOUT_SECONDS='five' is not an integer"}

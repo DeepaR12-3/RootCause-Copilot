@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-01T14:01:25.517566+00:00",
+  "backup": ".local\\backups\\platform-before-finalization.dump",
+  "incident_ids": [
+    "08ce57fb-e90c-44d9-a3be-907ba64e54ba",
+    "50af9ad5-0883-49e8-985a-77bf271df7ff",
+    "4956536c-7bd5-41df-a111-454fc736d509"
+  ],
+  "deleted": {
+    "remediation_actions": 1,
+    "hypothesis_citations": 1,
+    "root_cause_hypotheses": 1,
+    "diagnosis_results": 3,
+    "incident_evidence": 33,
+    "incidents": 3
+  },
+  "incidents_left": 25,
+  "trigger_state": "O",
+  "safeguard_blocks_delete": true,
+  "audit_entries_kept": 6,
+  "test_titles_left": 0
+}

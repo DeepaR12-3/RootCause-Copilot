@@ -1,0 +1,94 @@
+{
+  "at": "2026-11-01T14:23:04.034Z",
+  "browser": "Google Chrome, headless",
+  "runtime": "local",
+  "total_seconds": 267.4,
+  "summary": {
+    "incident_id": "eb0a6e24-2894-4bbb-a2c0-311a079b9de8",
+    "detection_on_screen_seconds": 20.6,
+    "rules_top_cause": "db_unavailable",
+    "rules_support": "strong",
+    "remediation_result": "{ \"reachable\": true, \"host\": \"127.0.0.1\", \"port\": 5434 }",
+    "ai_seconds": 70.8,
+    "ai_status": "done",
+    "ai_llm_status": "ok",
+    "ai_model": "llama3.2:1b",
+    "ai_top_cause": "db_unavailable",
+    "ai_explanation": "Services that depend on the database report failed connections; their errors and any storefront failures follow from that. Model's reading: The shop database is unavailable. The evidence points to the inventory and payment logs showing connection failures, which could be due to the database being down.",
+    "ai_llm_error": null,
+    "incident_duration_seconds": 232.248,
+    "fault_run_status": "detected",
+    "detection_delay_seconds": 9.709206,
+    "other_incidents": []
+  },
+  "steps": [
+    {
+      "at_seconds": 16.9,
+      "name": "1. Overview starts healthy",
+      "pass": true,
+      "detail": "0 open, 5/5 healthy"
+    },
+    {
+      "at_seconds": 19.6,
+      "name": "2. Fault lab stopped the shop database",
+      "pass": true,
+      "detail": "batch 490cfdef-003b-4830-8a08-02b5cd9a4058"
+    },
+    {
+      "at_seconds": 40.3,
+      "name": "3. Incident appeared on screen with no reload",
+      "pass": true,
+      "detail": "Service unavailable on shop-db, critical, 20.6 s after injection"
+    },
+    {
+      "at_seconds": 75,
+      "name": "4. Rules name the injected cause first",
+      "pass": true,
+      "detail": "db_unavailable, strong evidence, 26 ms"
+    },
+    {
+      "at_seconds": 80.3,
+      "name": "5. Read-only database check ran after approval",
+      "pass": true,
+      "detail": "{ \"reachable\": true, \"host\": \"127.0.0.1\", \"port\": 5434 }"
+    },
+    {
+      "at_seconds": 151.4,
+      "name": "6. AI analysis finished; rules keep the top cause",
+      "pass": true,
+      "detail": "model status: ok, llama3.2:1b, 70.8 s"
+    },
+    {
+      "at_seconds": 260.9,
+      "name": "7. System recovered and the incident resolved itself",
+      "pass": true,
+      "detail": "open for 232 s, 5/5 healthy"
+    },
+    {
+      "at_seconds": 267.4,
+      "name": "8. Fault run recorded as detected",
+      "pass": true,
+      "detail": "delay 9.709206 s"
+    },
+    {
+      "at_seconds": 267.4,
+      "name": "9. No other incident opened during the demonstration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "at_seconds": 267.4,
+      "name": "10. No console errors or failed requests",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "problems": [],
+  "apiRetries": [
+    {
+      "at_seconds": 108.2,
+      "path": "/incidents/eb0a6e24-2894-4bbb-a2c0-311a079b9de8",
+      "cause": "UND_ERR_SOCKET"
+    }
+  ]
+}

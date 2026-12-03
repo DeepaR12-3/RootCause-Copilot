@@ -1,0 +1,8 @@
+FAIL [9.0 s] 1. Overview starts healthy :: 1 open, 5/5 healthy
+PASS [108.4 s] 2. Fault lab stopped the shop database :: batch b8cd07dc-a119-42af-bef8-f32361b0c730
+PASS [130.5 s] 3. Incident appeared on screen with no reload :: Service unavailable on shop-db, critical, 22.1 s after injection
+PASS [167.5 s] 4. Rules name the injected cause first :: db_unavailable, strong evidence, 56 ms
+PASS [175.7 s] 5. Read-only database check ran after approval :: { "reachable": true, "host": "127.0.0.1", "port": 5434 }
+FAIL [217.2 s] Rehearsal stopped early :: fetch failed
+
+4 of 6 steps passed in 235.3 s

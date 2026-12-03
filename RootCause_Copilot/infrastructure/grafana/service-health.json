@@ -1,0 +1,47 @@
+{
+  "uid": "rootcause-service-health",
+  "title": "RootCause: Service Health",
+  "schemaVersion": 39,
+  "refresh": "15s",
+  "time": { "from": "now-30m", "to": "now" },
+  "panels": [
+    {
+      "id": 1, "type": "stat", "title": "Services up", "gridPos": { "x": 0, "y": 0, "w": 6, "h": 4 },
+      "datasource": "Prometheus",
+      "targets": [{ "expr": "sum(up{job=\"shop\"})", "refId": "A" }]
+    },
+    {
+      "id": 2, "type": "timeseries", "title": "Requests per second", "gridPos": { "x": 6, "y": 0, "w": 18, "h": 8 },
+      "datasource": "Prometheus",
+      "targets": [{ "expr": "sum by (service) (rate(http_requests_total[1m]))", "legendFormat": "{{service}}", "refId": "A" }]
+    },
+    {
+      "id": 3, "type": "timeseries", "title": "Share of requests failing (5xx)", "gridPos": { "x": 0, "y": 8, "w": 12, "h": 8 },
+      "datasource": "Prometheus", "fieldConfig": { "defaults": { "unit": "percentunit" } },
+      "targets": [{ "expr": "sum by (service) (rate(http_requests_total{status=~\"5..\"}[1m])) / sum by (service) (rate(http_requests_total[1m]))", "legendFormat": "{{service}}", "refId": "A" }]
+    },
+    {
+      "id": 4, "type": "timeseries", "title": "p95 latency", "gridPos": { "x": 12, "y": 8, "w": 12, "h": 8 },
+      "datasource": "Prometheus", "fieldConfig": { "defaults": { "unit": "s" } },
+      "targets": [{ "expr": "histogram_quantile(0.95, sum by (service, le) (rate(http_request_duration_seconds_bucket[1m])))", "legendFormat": "{{service}}", "refId": "A" }]
+    },
+    {
+      "id": 5, "type": "timeseries", "title": "CPU, percent of one core", "gridPos": { "x": 0, "y": 16, "w": 12, "h": 8 },
+      "datasource": "Prometheus", "fieldConfig": { "defaults": { "unit": "percent" } },
+      "targets": [{ "expr": "service_cpu_percent", "legendFormat": "{{service}}", "refId": "A" }]
+    },
+    {
+      "id": 6, "type": "timeseries", "title": "Memory", "gridPos": { "x": 12, "y": 16, "w": 12, "h": 8 },
+      "datasource": "Prometheus", "fieldConfig": { "defaults": { "unit": "bytes" } },
+      "targets": [{ "expr": "service_memory_bytes", "legendFormat": "{{service}}", "refId": "A" }]
+    },
+    {
+      "id": 7, "type": "timeseries", "title": "Database and upstream errors per second", "gridPos": { "x": 0, "y": 24, "w": 24, "h": 8 },
+      "datasource": "Prometheus",
+      "targets": [
+        { "expr": "sum by (service) (rate(db_errors_total[1m]))", "legendFormat": "{{service}} database", "refId": "A" },
+        { "expr": "sum by (service, kind) (rate(upstream_errors_total[1m]))", "legendFormat": "{{service}} upstream {{kind}}", "refId": "B" }
+      ]
+    }
+  ]
+}

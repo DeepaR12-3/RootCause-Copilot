@@ -1,0 +1,1839 @@
+{
+  "batch": "cc1e01d4-7ce6-4a0a-93af-6b2cd0d5c715",
+  "model": "llama3.2:1b",
+  "retrieval": {
+    "baseline": {
+      "incidents": 10,
+      "document_at_1": 6,
+      "document_at_3": 6,
+      "section_at_3": 6,
+      "mean_reciprocal_rank": 0.6
+    },
+    "evidence_only": {
+      "incidents": 10,
+      "document_at_1": 6,
+      "document_at_3": 8,
+      "section_at_3": 8,
+      "mean_reciprocal_rank": 0.683
+    },
+    "with_rules": {
+      "incidents": 10,
+      "document_at_1": 7,
+      "document_at_3": 10,
+      "section_at_3": 10,
+      "mean_reciprocal_rank": 0.817
+    }
+  },
+  "retrieval_by_incident": [
+    {
+      "scenario": "pod_crash",
+      "expected": "pod_terminated",
+      "incident_id": "d150ea48-c9a8-48ca-976a-914da3ac1212",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.599
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.554
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.543
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 0.3333333333333333
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.632
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.582
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.562
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 0.3333333333333333
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.714
+            },
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.703
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "How to investigate",
+              "title": "Unexpected pod termination",
+              "score": 0.702
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "container_restart",
+      "expected": "app_crash",
+      "incident_id": "c517aaae-af9b-4dd5-ac1d-f77d1ad810f3",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.575
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "Common causes",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.568
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "Resolution",
+              "title": "Database connection failures",
+              "score": 0.484
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "Common causes",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.62
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.608
+            },
+            {
+              "source": "data/documentation/configuration-errors.md",
+              "heading": "Symptoms",
+              "title": "Invalid application configuration",
+              "score": 0.508
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "Resolution",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.811
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "What it means",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.693
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.677
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "database_failure",
+      "expected": "db_unavailable",
+      "incident_id": "4b6162a1-f7d9-44e4-a7c2-7c9d2e3cbb7f",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "upload:test.txt",
+              "heading": "Common causes",
+              "title": "test",
+              "score": 0.604
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "How to investigate",
+              "title": "Database connection failures",
+              "score": 0.568
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "Resolution",
+              "title": "Database connection failures",
+              "score": 0.564
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 0.5
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "upload:test.txt",
+              "heading": "Common causes",
+              "title": "test",
+              "score": 0.609
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "How to investigate",
+              "title": "Database connection failures",
+              "score": 0.582
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "Symptoms",
+              "title": "Database connection failures",
+              "score": 0.558
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 0.5
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/configuration-errors.md",
+              "heading": "Symptoms",
+              "title": "Invalid application configuration",
+              "score": 0.599
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.562
+            },
+            {
+              "source": "data/documentation/configuration-errors.md",
+              "heading": "How to investigate",
+              "title": "Invalid application configuration",
+              "score": 0.541
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": false,
+            "section_at_3": false,
+            "reciprocal_rank": 0.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "cpu_pressure",
+      "expected": "cpu_saturation",
+      "incident_id": "fed7c782-24fd-4265-bd2f-58c24cb287c6",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "How to investigate",
+              "title": "High CPU and CPU saturation",
+              "score": 0.477
+            },
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "Resolution",
+              "title": "High CPU and CPU saturation",
+              "score": 0.44
+            },
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "How to investigate",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.405
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "Resolution",
+              "title": "High CPU and CPU saturation",
+              "score": 0.498
+            },
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "How to investigate",
+              "title": "High CPU and CPU saturation",
+              "score": 0.496
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "Symptoms",
+              "title": "Database connection failures",
+              "score": 0.435
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "What it looks like",
+              "title": "High CPU and CPU saturation",
+              "score": 0.566
+            },
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.55
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.532
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "memory_pressure",
+      "expected": "memory_exhaustion",
+      "incident_id": "5e4e61a6-34e9-426a-a735-cd71c2e8d757",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.605
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.569
+            },
+            {
+              "source": "data/documentation/docker-troubleshooting.md",
+              "heading": "Exit codes",
+              "title": "Docker container troubleshooting",
+              "score": 0.525
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.57
+            },
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "How to investigate",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.563
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.53
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/oomkilled.md",
+              "heading": "What it means",
+              "title": "OOMKilled and memory exhaustion",
+              "score": 0.807
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.659
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "How to investigate",
+              "title": "Unexpected pod termination",
+              "score": 0.623
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "network_latency",
+      "expected": "network_latency",
+      "incident_id": "740c3051-6bb9-41cc-9054-0a189ce63730",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/network-latency-and-loss.md",
+              "heading": "Resolution",
+              "title": "Network latency and packet loss between services",
+              "score": 0.547
+            },
+            {
+              "source": "data/documentation/network-latency-and-loss.md",
+              "heading": "How to investigate",
+              "title": "Network latency and packet loss between services",
+              "score": 0.515
+            },
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "How to investigate",
+              "title": "High CPU and CPU saturation",
+              "score": 0.504
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/network-latency-and-loss.md",
+              "heading": "Resolution",
+              "title": "Network latency and packet loss between services",
+              "score": 0.609
+            },
+            {
+              "source": "data/documentation/network-latency-and-loss.md",
+              "heading": "How to investigate",
+              "title": "Network latency and packet loss between services",
+              "score": 0.6
+            },
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "How to investigate",
+              "title": "High CPU and CPU saturation",
+              "score": 0.547
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/cpu-saturation.md",
+              "heading": "What it looks like",
+              "title": "High CPU and CPU saturation",
+              "score": 0.582
+            },
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "Readiness failures",
+              "title": "Readiness and liveness probes",
+              "score": 0.512
+            },
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "Resolution",
+              "title": "Readiness and liveness probes",
+              "score": 0.504
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": false,
+            "section_at_3": false,
+            "reciprocal_rank": 0.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "packet_loss",
+      "expected": "packet_loss",
+      "incident_id": "813faa99-4c5f-4f1d-be09-c922daa749e7",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "Resolution",
+              "title": "HTTP 500 error spikes",
+              "score": 0.586
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "How to investigate",
+              "title": "HTTP 500 error spikes",
+              "score": 0.58
+            },
+            {
+              "source": "upload:test.txt",
+              "heading": "Symptoms",
+              "title": "test",
+              "score": 0.533
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": false,
+            "section_at_3": false,
+            "reciprocal_rank": 0.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/network-latency-and-loss.md",
+              "heading": "Resolution",
+              "title": "Network latency and packet loss between services",
+              "score": 0.632
+            },
+            {
+              "source": "data/documentation/network-latency-and-loss.md",
+              "heading": "How to investigate",
+              "title": "Network latency and packet loss between services",
+              "score": 0.624
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "How to investigate",
+              "title": "HTTP 500 error spikes",
+              "score": 0.525
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "How to investigate",
+              "title": "HTTP 500 error spikes",
+              "score": 0.608
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "Resolution",
+              "title": "HTTP 500 error spikes",
+              "score": 0.592
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "What it means",
+              "title": "HTTP 500 error spikes",
+              "score": 0.581
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": false,
+            "section_at_3": false,
+            "reciprocal_rank": 0.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "invalid_config",
+      "expected": "invalid_config",
+      "incident_id": "1a4305ef-ae1a-4e6b-a70a-dd73a8b43255",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.573
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "Common causes",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.541
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "How to investigate",
+              "title": "Database connection failures",
+              "score": 0.538
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": false,
+            "section_at_3": false,
+            "reciprocal_rank": 0.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "How to investigate",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.588
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "Common causes",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.581
+            },
+            {
+              "source": "data/documentation/configuration-errors.md",
+              "heading": "Resolution",
+              "title": "Invalid application configuration",
+              "score": 0.579
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 0.3333333333333333
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "Resolution",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.804
+            },
+            {
+              "source": "data/documentation/crashloopbackoff.md",
+              "heading": "What it means",
+              "title": "CrashLoopBackOff troubleshooting",
+              "score": 0.689
+            },
+            {
+              "source": "data/documentation/pod-termination.md",
+              "heading": "What it looks like",
+              "title": "Unexpected pod termination",
+              "score": 0.689
+            }
+          ],
+          "score": {
+            "document_at_1": false,
+            "document_at_3": false,
+            "section_at_3": false,
+            "reciprocal_rank": 0.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "http_500",
+      "expected": "application_error",
+      "incident_id": "dac7a38e-3b30-44c3-adfb-2b7a71b4424c",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "Resolution",
+              "title": "HTTP 500 error spikes",
+              "score": 0.627
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "How to investigate",
+              "title": "HTTP 500 error spikes",
+              "score": 0.591
+            },
+            {
+              "source": "upload:test.txt",
+              "heading": "Symptoms",
+              "title": "test",
+              "score": 0.515
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "Resolution",
+              "title": "HTTP 500 error spikes",
+              "score": 0.652
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "How to investigate",
+              "title": "HTTP 500 error spikes",
+              "score": 0.634
+            },
+            {
+              "source": "upload:test.txt",
+              "heading": "Symptoms",
+              "title": "test",
+              "score": 0.595
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "How to investigate",
+              "title": "HTTP 500 error spikes",
+              "score": 0.618
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "What it means",
+              "title": "HTTP 500 error spikes",
+              "score": 0.58
+            },
+            {
+              "source": "data/documentation/http-500-errors.md",
+              "heading": "Resolution",
+              "title": "HTTP 500 error spikes",
+              "score": 0.579
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "readiness_failure",
+      "expected": "readiness_failure",
+      "incident_id": "35bfe595-729c-4588-9f41-e5316ab66201",
+      "variants": {
+        "evidence_only": {
+          "retrieved": [
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "Readiness failures",
+              "title": "Readiness and liveness probes",
+              "score": 0.617
+            },
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "How to investigate",
+              "title": "Readiness and liveness probes",
+              "score": 0.593
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "Resolution",
+              "title": "Database connection failures",
+              "score": 0.472
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "with_rules": {
+          "retrieved": [
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "Readiness failures",
+              "title": "Readiness and liveness probes",
+              "score": 0.632
+            },
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "How to investigate",
+              "title": "Readiness and liveness probes",
+              "score": 0.597
+            },
+            {
+              "source": "data/documentation/database-connections.md",
+              "heading": "Resolution",
+              "title": "Database connection failures",
+              "score": 0.49
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        },
+        "baseline": {
+          "retrieved": [
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "Readiness failures",
+              "title": "Readiness and liveness probes",
+              "score": 0.739
+            },
+            {
+              "source": "data/documentation/probes-and-readiness.md",
+              "heading": "Resolution",
+              "title": "Readiness and liveness probes",
+              "score": 0.672
+            },
+            {
+              "source": "data/documentation/configuration-errors.md",
+              "heading": "Symptoms",
+              "title": "Invalid application configuration",
+              "score": 0.645
+            }
+          ],
+          "score": {
+            "document_at_1": true,
+            "document_at_3": true,
+            "section_at_3": true,
+            "reciprocal_rank": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "modes": [
+    {
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 7,
+      "top3_correct": 10,
+      "undetermined": 0,
+      "llm_failed": 2,
+      "llm_no_valid_hypotheses": 0,
+      "citations_removed": 1,
+      "retrieval": {
+        "scored": 10,
+        "document_at_1": 6,
+        "document_at_3": 6,
+        "section_at_3": 6,
+        "mean_reciprocal_rank": 0.6
+      },
+      "citations": {
+        "analyses": 10,
+        "analyses_citing_a_document": 0,
+        "documents_cited": 0,
+        "documents_kept": 0,
+        "documents_valid": 0,
+        "rejected_for_cause": 0,
+        "documents_relevant": 0,
+        "sections_relevant": 0,
+        "documents_fit_claim": 0,
+        "evidence_cited": 0,
+        "evidence_valid": 0,
+        "document_citation_validity": null,
+        "document_citation_accuracy": null,
+        "section_citation_accuracy": null,
+        "citation_fits_claim": null,
+        "kept_citation_fits_claim": null,
+        "document_citation_coverage": 0.0,
+        "evidence_citation_validity": null
+      },
+      "top1_accuracy": 0.7,
+      "top3_accuracy": 1.0,
+      "top1_accuracy_all_injected": 0.7,
+      "mean_evidence_relevance": 0.817,
+      "mean_analysis_seconds": 64.73,
+      "mean_time_to_diagnosis_seconds": 80.695
+    },
+    {
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 10,
+      "top3_correct": 10,
+      "undetermined": 0,
+      "llm_failed": 2,
+      "llm_no_valid_hypotheses": 0,
+      "citations_removed": 1,
+      "retrieval": {
+        "scored": 10,
+        "document_at_1": 6,
+        "document_at_3": 6,
+        "section_at_3": 6,
+        "mean_reciprocal_rank": 0.6
+      },
+      "citations": {
+        "analyses": 10,
+        "analyses_citing_a_document": 0,
+        "documents_cited": 0,
+        "documents_kept": 0,
+        "documents_valid": 0,
+        "rejected_for_cause": 0,
+        "documents_relevant": 0,
+        "sections_relevant": 0,
+        "documents_fit_claim": 0,
+        "evidence_cited": 0,
+        "evidence_valid": 0,
+        "document_citation_validity": null,
+        "document_citation_accuracy": null,
+        "section_citation_accuracy": null,
+        "citation_fits_claim": null,
+        "kept_citation_fits_claim": null,
+        "document_citation_coverage": 0.0,
+        "evidence_citation_validity": null
+      },
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "top1_accuracy_all_injected": 1.0,
+      "mean_evidence_relevance": 0.792,
+      "mean_analysis_seconds": 71.344,
+      "mean_time_to_diagnosis_seconds": 87.309
+    },
+    {
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 10,
+      "top3_correct": 10,
+      "undetermined": 0,
+      "llm_failed": 0,
+      "llm_no_valid_hypotheses": 0,
+      "citations_removed": 0,
+      "retrieval": {
+        "scored": 10,
+        "document_at_1": 7,
+        "document_at_3": 10,
+        "section_at_3": 10,
+        "mean_reciprocal_rank": 0.817
+      },
+      "citations": {
+        "analyses": 10,
+        "analyses_citing_a_document": 10,
+        "documents_cited": 30,
+        "documents_kept": 30,
+        "documents_valid": 30,
+        "rejected_for_cause": 0,
+        "documents_relevant": 25,
+        "sections_relevant": 25,
+        "documents_fit_claim": 9,
+        "evidence_cited": 57,
+        "evidence_valid": 57,
+        "document_citation_validity": 1.0,
+        "document_citation_accuracy": 0.833,
+        "section_citation_accuracy": 0.833,
+        "citation_fits_claim": 0.3,
+        "kept_citation_fits_claim": 0.3,
+        "document_citation_coverage": 1.0,
+        "evidence_citation_validity": 1.0
+      },
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "top1_accuracy_all_injected": 1.0,
+      "mean_evidence_relevance": 0.74,
+      "mean_analysis_seconds": 63.16,
+      "mean_time_to_diagnosis_seconds": 79.126
+    },
+    {
+      "mode": "combined",
+      "model": "llama3.2:1b v4-rules-rank",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 10,
+      "top3_correct": 10,
+      "undetermined": 0,
+      "llm_failed": 1,
+      "llm_no_valid_hypotheses": 0,
+      "citations_removed": 0,
+      "retrieval": {
+        "scored": 10,
+        "document_at_1": 7,
+        "document_at_3": 10,
+        "section_at_3": 10,
+        "mean_reciprocal_rank": 0.817
+      },
+      "citations": {
+        "analyses": 10,
+        "analyses_citing_a_document": 9,
+        "documents_cited": 18,
+        "documents_kept": 18,
+        "documents_valid": 18,
+        "rejected_for_cause": 0,
+        "documents_relevant": 13,
+        "sections_relevant": 13,
+        "documents_fit_claim": 13,
+        "evidence_cited": 36,
+        "evidence_valid": 36,
+        "document_citation_validity": 1.0,
+        "document_citation_accuracy": 0.722,
+        "section_citation_accuracy": 0.722,
+        "citation_fits_claim": 0.722,
+        "kept_citation_fits_claim": 0.722,
+        "document_citation_coverage": 0.9,
+        "evidence_citation_validity": 1.0
+      },
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "top1_accuracy_all_injected": 1.0,
+      "mean_evidence_relevance": 0.68,
+      "mean_analysis_seconds": 38.918,
+      "mean_time_to_diagnosis_seconds": 54.883
+    },
+    {
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 10,
+      "top3_correct": 10,
+      "undetermined": 0,
+      "llm_failed": 1,
+      "llm_no_valid_hypotheses": 7,
+      "citations_removed": 76,
+      "retrieval": {
+        "scored": 10,
+        "document_at_1": 6,
+        "document_at_3": 6,
+        "section_at_3": 6,
+        "mean_reciprocal_rank": 0.6
+      },
+      "citations": {
+        "analyses": 10,
+        "analyses_citing_a_document": 0,
+        "documents_cited": 3,
+        "documents_kept": 0,
+        "documents_valid": 0,
+        "rejected_for_cause": 0,
+        "documents_relevant": 0,
+        "sections_relevant": 0,
+        "documents_fit_claim": 0,
+        "evidence_cited": 0,
+        "evidence_valid": 0,
+        "document_citation_validity": 0.0,
+        "document_citation_accuracy": 0.0,
+        "section_citation_accuracy": 0.0,
+        "citation_fits_claim": 0.0,
+        "kept_citation_fits_claim": null,
+        "document_citation_coverage": 0.0,
+        "evidence_citation_validity": null
+      },
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "top1_accuracy_all_injected": 1.0,
+      "mean_evidence_relevance": 0.863,
+      "mean_analysis_seconds": 57.585,
+      "mean_time_to_diagnosis_seconds": 73.55
+    },
+    {
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 3,
+      "top3_correct": 5,
+      "undetermined": 0,
+      "llm_failed": 0,
+      "llm_no_valid_hypotheses": 0,
+      "citations_removed": 1,
+      "retrieval": null,
+      "citations": null,
+      "top1_accuracy": 0.3,
+      "top3_accuracy": 0.5,
+      "top1_accuracy_all_injected": 0.3,
+      "mean_evidence_relevance": 0.583,
+      "mean_analysis_seconds": 53.935,
+      "mean_time_to_diagnosis_seconds": 69.9
+    },
+    {
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "undetermined": 7,
+      "llm_failed": 0,
+      "llm_no_valid_hypotheses": 7,
+      "citations_removed": 92,
+      "retrieval": null,
+      "citations": null,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.1,
+      "top1_accuracy_all_injected": 0.1,
+      "mean_evidence_relevance": 0.132,
+      "mean_analysis_seconds": 43.308,
+      "mean_time_to_diagnosis_seconds": 59.273
+    },
+    {
+      "mode": "rules",
+      "model": "rules-v2",
+      "analysed": 10,
+      "injected": 10,
+      "top1_correct": 10,
+      "top3_correct": 10,
+      "undetermined": 0,
+      "llm_failed": 0,
+      "llm_no_valid_hypotheses": 0,
+      "citations_removed": 0,
+      "retrieval": null,
+      "citations": null,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "top1_accuracy_all_injected": 1.0,
+      "mean_evidence_relevance": 0.94,
+      "mean_analysis_seconds": 0.018,
+      "mean_time_to_diagnosis_seconds": 15.984
+    }
+  ],
+  "analyses": [
+    {
+      "scenario": "pod_crash",
+      "expected": "pod_terminated",
+      "diagnosis_id": "970daef4-cc3e-4255-87ac-394cb0a6ace2",
+      "llm_status": "ok",
+      "top_cause": "pod_terminated",
+      "seconds": 31.0,
+      "prompt_tokens": 658,
+      "output_tokens": 66,
+      "llm_error": null,
+      "retrieval_query": "Container was terminated externally: payment container was terminated externally. Container restart spike on payment. payment: status Running, ready=True, just exited with code 137 reason Terminated Killing: Container terminated by external signal Terminated: Container exited with code 137 (Terminated); restarting in 5s Started: Started process 16808 Ready: Readiness probe succeeded Started: Started process 16712 payment metrics: cpu 1%, memory 36% of limit, own latency 205 ms, host cpu 37%",
+      "retrieved": [
+        {
+          "score": 0.632,
+          "title": "OOMKilled and memory exhaustion",
+          "source": "data/documentation/oomkilled.md",
+          "heading": "What it means",
+          "chunk_id": 33,
+          "citation": "D1",
+          "document_id": "6b737651-00c0-4ca1-8795-27e8de01355e"
+        },
+        {
+          "score": 0.582,
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D2",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "score": 0.562,
+          "title": "Unexpected pod termination",
+          "source": "data/documentation/pod-termination.md",
+          "heading": "What it looks like",
+          "chunk_id": 36,
+          "citation": "D3",
+          "document_id": "a0624b77-7a00-48c4-a5a6-c22a0fb5a660"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "pod_terminated",
+          "title": "OOMKilled and memory exhaustion",
+          "source": "data/documentation/oomkilled.md",
+          "heading": "What it means",
+          "chunk_id": 33,
+          "citation": "D1",
+          "document_id": "6b737651-00c0-4ca1-8795-27e8de01355e"
+        },
+        {
+          "cause": "pod_terminated",
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D2",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "container_restart",
+      "expected": "app_crash",
+      "diagnosis_id": "00fd68ae-e2e4-4ce5-8912-e4c40a40f157",
+      "llm_status": "ok",
+      "top_cause": "app_crash",
+      "seconds": 38.7,
+      "prompt_tokens": 768,
+      "output_tokens": 105,
+      "llm_error": null,
+      "retrieval_query": "Application crashes at startup or runtime: payment process keeps crashing. CrashLoopBackOff on payment. payment: status CrashLoopBackOff, ready=False, just exited with code 1 reason Error Error: Container exited with code 1 (Error); restarting in 5s BackOff: Container exited with code 1 (Error); restarting in 10s BackOff: Container exited with code 1 (Error); restarting in 20s payment logs: Traceback (most recent call last): RuntimeError: unrecoverable state while loading payment ledger RolloutRestart: Configuration changed; restarting inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host storefront logs: request to payment timed out:",
+      "retrieved": [
+        {
+          "score": 0.62,
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "Common causes",
+          "chunk_id": 9,
+          "citation": "D1",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "score": 0.608,
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D2",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "score": 0.508,
+          "title": "Invalid application configuration",
+          "source": "data/documentation/configuration-errors.md",
+          "heading": "Symptoms",
+          "chunk_id": 1,
+          "citation": "D3",
+          "document_id": "63be6a93-7de5-469d-b007-2e56590b4221"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "app_crash",
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "Common causes",
+          "chunk_id": 9,
+          "citation": "D1",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "cause": "app_crash",
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D2",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "database_failure",
+      "expected": "db_unavailable",
+      "diagnosis_id": "90bb973f-6bd8-4840-96db-ac7e8c639e65",
+      "llm_status": "ok",
+      "top_cause": "db_unavailable",
+      "seconds": 40.6,
+      "prompt_tokens": 715,
+      "output_tokens": 110,
+      "llm_error": null,
+      "retrieval_query": "Database unavailable: The shop database is unavailable. Service unavailable on shop-db. shop-db: status Stopped, ready=False Killing: Database process stopped inventory logs: database connection failed: connection timeout expired storefront logs: request to inventory timed out:",
+      "retrieved": [
+        {
+          "score": 0.609,
+          "title": "test",
+          "source": "upload:test.txt",
+          "heading": "Common causes",
+          "chunk_id": 49,
+          "citation": "D1",
+          "document_id": "e53ede77-169c-498d-8dc7-6cd0514fbfa9"
+        },
+        {
+          "score": 0.582,
+          "title": "Database connection failures",
+          "source": "data/documentation/database-connections.md",
+          "heading": "How to investigate",
+          "chunk_id": 12,
+          "citation": "D2",
+          "document_id": "2952ccfc-1a27-4279-b8b2-49ab3c4c4ac3"
+        },
+        {
+          "score": 0.558,
+          "title": "Database connection failures",
+          "source": "data/documentation/database-connections.md",
+          "heading": "Symptoms",
+          "chunk_id": 11,
+          "citation": "D3",
+          "document_id": "2952ccfc-1a27-4279-b8b2-49ab3c4c4ac3"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "db_unavailable",
+          "title": "test",
+          "source": "upload:test.txt",
+          "heading": "Common causes",
+          "chunk_id": 49,
+          "citation": "D1",
+          "document_id": "e53ede77-169c-498d-8dc7-6cd0514fbfa9"
+        },
+        {
+          "cause": "db_unavailable",
+          "title": "Database connection failures",
+          "source": "data/documentation/database-connections.md",
+          "heading": "How to investigate",
+          "chunk_id": 12,
+          "citation": "D2",
+          "document_id": "2952ccfc-1a27-4279-b8b2-49ab3c4c4ac3"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "cpu_pressure",
+      "expected": "cpu_saturation",
+      "diagnosis_id": "e613385f-cb5a-431d-b982-98f4111d6176",
+      "llm_status": "failed",
+      "top_cause": "cpu_saturation",
+      "seconds": 101.8,
+      "prompt_tokens": null,
+      "output_tokens": null,
+      "llm_error": "Model output cut off at the output token limit: {\n \"evidence\": [\n  \"E1\",\n  \"E2\",\n  \"E3\",\n  \"E4\"\n ],\n \"explanation\": \"E1: ConnectionResetError indicates a network issue. E2: Running status confirms the service is available. E3: Running status confir",
+      "retrieval_query": "CPU saturation: inventory is CPU saturated. High CPU usage on inventory. inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host inventory metrics: cpu 100%, memory 36% of limit, 0% of requests failing, own latency 960 ms, host cpu 40%",
+      "retrieved": [
+        {
+          "score": 0.498,
+          "title": "High CPU and CPU saturation",
+          "source": "data/documentation/cpu-saturation.md",
+          "heading": "Resolution",
+          "chunk_id": 6,
+          "citation": "D1",
+          "document_id": "490784cf-023b-4d80-ab2d-4f859a8cc9fc"
+        },
+        {
+          "score": 0.496,
+          "title": "High CPU and CPU saturation",
+          "source": "data/documentation/cpu-saturation.md",
+          "heading": "How to investigate",
+          "chunk_id": 5,
+          "citation": "D2",
+          "document_id": "490784cf-023b-4d80-ab2d-4f859a8cc9fc"
+        },
+        {
+          "score": 0.435,
+          "title": "Database connection failures",
+          "source": "data/documentation/database-connections.md",
+          "heading": "Symptoms",
+          "chunk_id": 11,
+          "citation": "D3",
+          "document_id": "2952ccfc-1a27-4279-b8b2-49ab3c4c4ac3"
+        }
+      ],
+      "document_citations": [],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "memory_pressure",
+      "expected": "memory_exhaustion",
+      "diagnosis_id": "129c2f3c-3e08-4cce-9f4b-2c9bbed2884c",
+      "llm_status": "ok",
+      "top_cause": "memory_exhaustion",
+      "seconds": 32.3,
+      "prompt_tokens": 810,
+      "output_tokens": 88,
+      "llm_error": null,
+      "retrieval_query": "Memory limit exceeded (OOM): inventory exceeded its memory limit. Container OOMKilled on inventory. inventory: status Running, ready=True, just exited with code 137 reason OOMKilled OOMKilling: Memory 183 MiB exceeded limit 180 MiB; container killed OOMKilled: Container exited with code 137 (OOMKilled); restarting in 5s inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host Started: Started process 9680 Ready: Readiness probe succeeded inventory metrics: cpu 3%, memory 36% of limit, 0% of requests failing, own latency 180 ms, host cpu 49% storefront logs: request to inventory timed out:",
+      "retrieved": [
+        {
+          "score": 0.57,
+          "title": "OOMKilled and memory exhaustion",
+          "source": "data/documentation/oomkilled.md",
+          "heading": "What it means",
+          "chunk_id": 33,
+          "citation": "D1",
+          "document_id": "6b737651-00c0-4ca1-8795-27e8de01355e"
+        },
+        {
+          "score": 0.563,
+          "title": "OOMKilled and memory exhaustion",
+          "source": "data/documentation/oomkilled.md",
+          "heading": "How to investigate",
+          "chunk_id": 34,
+          "citation": "D2",
+          "document_id": "6b737651-00c0-4ca1-8795-27e8de01355e"
+        },
+        {
+          "score": 0.53,
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D3",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "memory_exhaustion",
+          "title": "OOMKilled and memory exhaustion",
+          "source": "data/documentation/oomkilled.md",
+          "heading": "What it means",
+          "chunk_id": 33,
+          "citation": "D1",
+          "document_id": "6b737651-00c0-4ca1-8795-27e8de01355e"
+        },
+        {
+          "cause": "memory_exhaustion",
+          "title": "OOMKilled and memory exhaustion",
+          "source": "data/documentation/oomkilled.md",
+          "heading": "How to investigate",
+          "chunk_id": 34,
+          "citation": "D2",
+          "document_id": "6b737651-00c0-4ca1-8795-27e8de01355e"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "network_latency",
+      "expected": "network_latency",
+      "diagnosis_id": "f79b65eb-b042-4d4d-a856-c68b6c808722",
+      "llm_status": "ok",
+      "top_cause": "network_latency",
+      "seconds": 32.3,
+      "prompt_tokens": 735,
+      "output_tokens": 127,
+      "llm_error": null,
+      "retrieval_query": "Network latency between services: Slow network between storefront and its upstreams. High response latency on storefront. storefront metrics: cpu 1%, memory 35% of limit, 0% of requests failing, own latency 2282 ms, upstream calls take 1038 ms, host cpu 10% inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host",
+      "retrieved": [
+        {
+          "score": 0.609,
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "Resolution",
+          "chunk_id": 32,
+          "citation": "D1",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        },
+        {
+          "score": 0.6,
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "How to investigate",
+          "chunk_id": 31,
+          "citation": "D2",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        },
+        {
+          "score": 0.547,
+          "title": "High CPU and CPU saturation",
+          "source": "data/documentation/cpu-saturation.md",
+          "heading": "How to investigate",
+          "chunk_id": 5,
+          "citation": "D3",
+          "document_id": "490784cf-023b-4d80-ab2d-4f859a8cc9fc"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "network_latency",
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "Resolution",
+          "chunk_id": 32,
+          "citation": "D1",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        },
+        {
+          "cause": "network_latency",
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "How to investigate",
+          "chunk_id": 31,
+          "citation": "D2",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "packet_loss",
+      "expected": "packet_loss",
+      "diagnosis_id": "3dc60c9a-1ccb-4c12-ac75-288719ab0c48",
+      "llm_status": "ok",
+      "top_cause": "packet_loss",
+      "seconds": 27.1,
+      "prompt_tokens": 755,
+      "output_tokens": 75,
+      "llm_error": null,
+      "retrieval_query": "Network packet loss between services: Requests from storefront are intermittently lost. Network latency between services: Slow network between storefront and its upstreams. HTTP 5xx error spike on storefront. storefront logs: request to payment timed out: no response before timeout | request to inventory timed out: no response before timeout storefront metrics: cpu 1%, memory 35% of limit, 23% of requests failing, own latency 2169 ms, upstream calls take 2075 ms, upstream timeouts 0.24/s, host cpu 1 inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host",
+      "retrieved": [
+        {
+          "score": 0.632,
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "Resolution",
+          "chunk_id": 32,
+          "citation": "D1",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        },
+        {
+          "score": 0.624,
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "How to investigate",
+          "chunk_id": 31,
+          "citation": "D2",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        },
+        {
+          "score": 0.525,
+          "title": "HTTP 500 error spikes",
+          "source": "data/documentation/http-500-errors.md",
+          "heading": "How to investigate",
+          "chunk_id": 20,
+          "citation": "D3",
+          "document_id": "7c2395d4-281e-43a1-9a84-2ac98230fbf1"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "packet_loss",
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "Resolution",
+          "chunk_id": 32,
+          "citation": "D1",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        },
+        {
+          "cause": "packet_loss",
+          "title": "Network latency and packet loss between services",
+          "source": "data/documentation/network-latency-and-loss.md",
+          "heading": "How to investigate",
+          "chunk_id": 31,
+          "citation": "D2",
+          "document_id": "d2320baf-2478-4281-841d-31b824b84bba"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "invalid_config",
+      "expected": "invalid_config",
+      "diagnosis_id": "b3286e81-df52-4b03-8fe6-98fc823461d2",
+      "llm_status": "ok",
+      "top_cause": "invalid_config",
+      "seconds": 28.8,
+      "prompt_tokens": 731,
+      "output_tokens": 84,
+      "llm_error": null,
+      "retrieval_query": "Invalid application configuration: payment has an invalid configuration value. Application crashes at startup or runtime: payment process keeps crashing. CrashLoopBackOff on payment. payment: status CrashLoopBackOff, ready=False, just exited with code 78 reason Error Error: Container exited with code 78 (Error); restarting in 5s BackOff: Container exited with code 78 (Error); restarting in 10s BackOff: Container exited with code 78 (Error); restarting in 20s payment logs: invalid configuration: PAYMENT_TIMEOUT_SECONDS='five' is not an integer RolloutRestart: Configuration changed; restarting inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host storefront logs: request to payment timed out:",
+      "retrieved": [
+        {
+          "score": 0.588,
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D1",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "score": 0.581,
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "Common causes",
+          "chunk_id": 9,
+          "citation": "D2",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "score": 0.579,
+          "title": "Invalid application configuration",
+          "source": "data/documentation/configuration-errors.md",
+          "heading": "Resolution",
+          "chunk_id": 3,
+          "citation": "D3",
+          "document_id": "63be6a93-7de5-469d-b007-2e56590b4221"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "invalid_config",
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "How to investigate",
+          "chunk_id": 8,
+          "citation": "D1",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        },
+        {
+          "cause": "invalid_config",
+          "title": "CrashLoopBackOff troubleshooting",
+          "source": "data/documentation/crashloopbackoff.md",
+          "heading": "Common causes",
+          "chunk_id": 9,
+          "citation": "D2",
+          "document_id": "e8b7dfe3-6bbd-441f-b5a5-812702f4049e"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "http_500",
+      "expected": "application_error",
+      "diagnosis_id": "fa8ec306-61f0-4de1-80e6-28ba801c907b",
+      "llm_status": "ok",
+      "top_cause": "application_error",
+      "seconds": 32.9,
+      "prompt_tokens": 737,
+      "output_tokens": 133,
+      "llm_error": null,
+      "retrieval_query": "Application-level errors (HTTP 500): payment is returning HTTP 500 errors. Upstream service failure: An upstream of storefront is failing. HTTP 5xx error spike on payment. payment logs: unhandled exception while processing request: KeyError 'currency' payment metrics: cpu 0%, memory 36% of limit, 61% of requests failing, own latency 162 ms, host cpu 20% inventory logs: Traceback (most recent call last): ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host storefront logs: payment returned HTTP 500 for /pay",
+      "retrieved": [
+        {
+          "score": 0.652,
+          "title": "HTTP 500 error spikes",
+          "source": "data/documentation/http-500-errors.md",
+          "heading": "Resolution",
+          "chunk_id": 21,
+          "citation": "D1",
+          "document_id": "7c2395d4-281e-43a1-9a84-2ac98230fbf1"
+        },
+        {
+          "score": 0.634,
+          "title": "HTTP 500 error spikes",
+          "source": "data/documentation/http-500-errors.md",
+          "heading": "How to investigate",
+          "chunk_id": 20,
+          "citation": "D2",
+          "document_id": "7c2395d4-281e-43a1-9a84-2ac98230fbf1"
+        },
+        {
+          "score": 0.595,
+          "title": "test",
+          "source": "upload:test.txt",
+          "heading": "Symptoms",
+          "chunk_id": 50,
+          "citation": "D3",
+          "document_id": "e53ede77-169c-498d-8dc7-6cd0514fbfa9"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "application_error",
+          "title": "HTTP 500 error spikes",
+          "source": "data/documentation/http-500-errors.md",
+          "heading": "Resolution",
+          "chunk_id": 21,
+          "citation": "D1",
+          "document_id": "7c2395d4-281e-43a1-9a84-2ac98230fbf1"
+        },
+        {
+          "cause": "application_error",
+          "title": "HTTP 500 error spikes",
+          "source": "data/documentation/http-500-errors.md",
+          "heading": "How to investigate",
+          "chunk_id": 20,
+          "citation": "D2",
+          "document_id": "7c2395d4-281e-43a1-9a84-2ac98230fbf1"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    },
+    {
+      "scenario": "readiness_failure",
+      "expected": "readiness_failure",
+      "diagnosis_id": "f18f77c2-e355-496f-b9ea-031a1d65b08a",
+      "llm_status": "ok",
+      "top_cause": "readiness_failure",
+      "seconds": 23.7,
+      "prompt_tokens": 541,
+      "output_tokens": 89,
+      "llm_error": null,
+      "retrieval_query": "Readiness probe failure: inventory is failing its readiness probe. Readiness probe failing on inventory. inventory: status Running, ready=False Unhealthy: Readiness probe failed: HTTP status 503 inventory logs: readiness check failing: dependency warm-up not complete inventory metrics: cpu 2%, memory 36% of limit, own latency 210 ms, host cpu 21%",
+      "retrieved": [
+        {
+          "score": 0.632,
+          "title": "Readiness and liveness probes",
+          "source": "data/documentation/probes-and-readiness.md",
+          "heading": "Readiness failures",
+          "chunk_id": 40,
+          "citation": "D1",
+          "document_id": "a166f056-911e-4625-b44f-bd13cf2d652f"
+        },
+        {
+          "score": 0.597,
+          "title": "Readiness and liveness probes",
+          "source": "data/documentation/probes-and-readiness.md",
+          "heading": "How to investigate",
+          "chunk_id": 41,
+          "citation": "D2",
+          "document_id": "a166f056-911e-4625-b44f-bd13cf2d652f"
+        },
+        {
+          "score": 0.49,
+          "title": "Database connection failures",
+          "source": "data/documentation/database-connections.md",
+          "heading": "Resolution",
+          "chunk_id": 14,
+          "citation": "D3",
+          "document_id": "2952ccfc-1a27-4279-b8b2-49ab3c4c4ac3"
+        }
+      ],
+      "document_citations": [
+        {
+          "cause": "readiness_failure",
+          "title": "Readiness and liveness probes",
+          "source": "data/documentation/probes-and-readiness.md",
+          "heading": "Readiness failures",
+          "chunk_id": 40,
+          "citation": "D1",
+          "document_id": "a166f056-911e-4625-b44f-bd13cf2d652f"
+        },
+        {
+          "cause": "readiness_failure",
+          "title": "Readiness and liveness probes",
+          "source": "data/documentation/probes-and-readiness.md",
+          "heading": "How to investigate",
+          "chunk_id": 41,
+          "citation": "D2",
+          "document_id": "a166f056-911e-4625-b44f-bd13cf2d652f"
+        }
+      ],
+      "rejected_documents": [],
+      "removed_citations": []
+    }
+  ]
+}

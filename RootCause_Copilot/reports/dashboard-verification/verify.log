@@ -1,0 +1,98 @@
+Browser: chrome headless
+PASS [auth] signed-out visitor is sent to the login page :: http://127.0.0.1:8000/login
+PASS [states] wrong password shows the server's message
+PASS [auth] correct login opens the dashboard
+PASS [real data] Overview: open-incident tile matches the API :: API open_total=0
+PASS [real data] Overview: healthy count matches the API :: 5 / 5
+PASS [real data] Overview: resolved count matches the API :: API resolved_7d=27
+PASS [real data] Overview: every service from the API is listed
+PASS [real data] Overview: runtime is shown as local
+PASS [layout] Overview: no sideways page scroll at 1280x590
+PASS [layout] sidebar: all 12 links are reachable at this height :: 12 links
+PASS [states] Active incidents: real empty state is shown
+PASS [real data] created a labelled test incident through the API :: 4956536c-7bd5-41df-a111-454fc736d509
+PASS [real data] Active incidents: the new incident appears with no reload (live polling)
+PASS [states] Active incidents: empty search says nothing matched
+PASS [real data] new incident's page opens, with its evidence frozen
+PASS [real data] resolving through the API updates the open page with no reload
+PASS [real data] History: newest incidents from the API are listed :: 5 of 5
+PASS [real data] History: the test incident is listed
+PASS [real data] History: number of rows matches the API :: 28 rows
+PASS [real data] History: severity filter matches the API :: 11 critical
+PASS [layout] History: no sideways page scroll at 1280x590
+PASS [real data] RCA: summary matches the API
+PASS [rca] RCA: section "Confirmed facts" is shown
+PASS [rca] RCA: section "Inferences" is shown
+PASS [rca] RCA: section "Hypotheses, ranked" is shown
+PASS [rca] RCA: ranked hypotheses come from the API, in order :: pod_terminated
+PASS [rca] RCA: no confidence percentage is shown
+PASS [rca] RCA: every saved analysis can be chosen :: 6 analyses
+PASS [layout] RCA: no sideways page scroll at 1280x590
+PASS [rca] RCA: choosing the rules analysis shows its result :: db_unavailable/strong
+PASS [rca] RCA: choosing the llm-only analysis shows its result :: pod_terminated/weak
+PASS [rca] RCA: an evidence item expands
+PASS [rca] RCA: dry run reports what would happen and changes nothing
+PASS [real data] RCA evidence tab: item count matches the API :: 22 items
+PASS [real data] RCA timeline: entry count matches the API :: 17 entries
+PASS [real data] Evidence explorer: search matches the API :: 4 items
+PASS [real data] Evidence explorer: source filter matches the API :: 4 items
+PASS [states] Evidence explorer: empty result is explained
+PASS [metrics] Metrics: chart lines are drawn from real data :: 14 lines
+PASS [real data] Metrics: API has real points for the chart :: 61 points, query: sum by (service) (rate(http_requests_total[1m]))
+PASS [metrics] Metrics: hovering shows a tooltip
+PASS [metrics] Metrics: each chart has a table view
+PASS [layout] Metrics: no sideways page scroll at 1280x590
+PASS [layout] Cluster health: no sideways page scroll at 1280x590
+PASS [layout] Logs: no sideways page scroll at 1280x590
+PASS [layout] Traces: no sideways page scroll at 1280x590
+PASS [real data] Traces: selecting a trace shows its spans
+PASS [layout] Knowledge base: no sideways page scroll at 1280x590
+PASS [real data] Knowledge base: real semantic search returns the right guide
+PASS [layout] Fault lab: no sideways page scroll at 1280x590
+PASS [layout] Evaluation: no sideways page scroll at 1280x590
+PASS [layout] Evaluation: every mode in the accuracy chart has a label :: 7 labels, 7 modes
+PASS [layout] Evaluation: the details table fits without hidden columns at 1280x590
+PASS [network] status API answers in under 1.5 s with Ollama stopped :: 0.97 s
+PASS [layout] sidebar: all links are visible without scrolling at 1280x590
+PASS [layout] Settings: no sideways page scroll at 1280x590
+PASS [real data] Settings: audit log shows the verification's own actions
+PASS [console] no console errors or warnings in normal use
+PASS [console] no uncaught page errors
+PASS [network] no failed requests
+PASS [network] no 4xx or 5xx responses
+PASS [states] loading state is shown while data is on its way
+PASS [states] Overview: during a failure, it doesn't report no open incidents or keep loading
+PASS [states] Overview: says the components and runtime are unavailable
+PASS [states] Incident history: API failure shows the error, and the page survives
+PASS [states] Incident history: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Evidence explorer: API failure shows the error, and the page survives
+PASS [states] Evidence explorer: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Cluster health: API failure shows the error, and the page survives
+PASS [states] Cluster health: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Logs: API failure shows the error, and the page survives
+PASS [states] Logs: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Traces: API failure shows the error, and the page survives
+PASS [states] Traces: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Evaluation: API failure shows the error, and the page survives
+PASS [states] Evaluation: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Knowledge base: API failure shows the error, and the page survives
+PASS [states] Knowledge base: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Fault lab: API failure shows the error, and the page survives
+PASS [states] Fault lab: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Settings: API failure shows the error, and the page survives
+PASS [states] Settings: during a failure, it doesn't say the list is empty or keep loading
+PASS [states] Metrics: Prometheus failure is shown on every chart :: 5 of 5
+PASS [states] backend completely unreachable: a plain-language error shows, not a blank page :: Cannot reach the backend. Check that it is running.
+PASS [states] backend completely unreachable: it doesn't say the list is empty
+PASS [states] History: empty state
+PASS [states] Metrics: empty state
+PASS [states] Evaluation: empty state invents no numbers
+PASS [states] expired session returns to the login page :: http://127.0.0.1:8000/login
+PASS [layout] full-hd (1920x1080): no sideways page scroll
+PASS [layout] dark-laptop (1280x590): no sideways page scroll
+PASS [layout] phone (390x844): no sideways page scroll
+PASS [layout] phone: the menu opens and navigates
+
+NOTE incidents raised during this run with no fault injected: 0
+
+93 of 93 checks passed

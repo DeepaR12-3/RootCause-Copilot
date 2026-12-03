@@ -1,0 +1,12 @@
+PASS [16.9 s] 1. Overview starts healthy :: 0 open, 5/5 healthy
+PASS [19.6 s] 2. Fault lab stopped the shop database :: batch 490cfdef-003b-4830-8a08-02b5cd9a4058
+PASS [40.3 s] 3. Incident appeared on screen with no reload :: Service unavailable on shop-db, critical, 20.6 s after injection
+PASS [75.0 s] 4. Rules name the injected cause first :: db_unavailable, strong evidence, 26 ms
+PASS [80.3 s] 5. Read-only database check ran after approval :: { "reachable": true, "host": "127.0.0.1", "port": 5434 }
+PASS [151.4 s] 6. AI analysis finished; rules keep the top cause :: model status: ok, llama3.2:1b, 70.8 s
+PASS [260.9 s] 7. System recovered and the incident resolved itself :: open for 232 s, 5/5 healthy
+PASS [267.4 s] 8. Fault run recorded as detected :: delay 9.709206 s
+PASS [267.4 s] 9. No other incident opened during the demonstration
+PASS [267.4 s] 10. No console errors or failed requests
+
+10 of 10 steps passed in 267.4 s

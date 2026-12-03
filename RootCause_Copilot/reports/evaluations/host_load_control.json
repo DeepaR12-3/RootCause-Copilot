@@ -1,0 +1,86 @@
+[
+  {
+    "scenario": "control",
+    "injected_at": "2026-11-01T13:33:09.732927+05:30",
+    "status": "clean",
+    "seconds": 150,
+    "host_cpu_mean": null,
+    "host_cpu_max": null,
+    "peak_p95_latency_s": {
+      "inventory": 0.223,
+      "payment": 0.217,
+      "storefront": 0.3
+    },
+    "services_over_500ms": []
+  },
+  {
+    "scenario": "control",
+    "injected_at": "2026-11-01T14:53:01.057326+05:30",
+    "status": "clean",
+    "seconds": 150,
+    "host_cpu_mean": 19.4,
+    "host_cpu_max": 65.3,
+    "peak_p95_latency_s": {
+      "inventory": 0.214,
+      "payment": 0.222,
+      "storefront": 0.25
+    },
+    "services_over_500ms": []
+  },
+  {
+    "scenario": "control_host_load",
+    "injected_at": "2026-11-01T14:57:41.356993+05:30",
+    "status": "clean",
+    "seconds": 150,
+    "host_cpu_mean": 93.1,
+    "host_cpu_max": 100.0,
+    "peak_p95_latency_s": {
+      "inventory": 0.287,
+      "payment": 0.247,
+      "storefront": 0.481
+    },
+    "services_over_500ms": []
+  },
+  {
+    "scenario": "control_host_load",
+    "injected_at": "2026-11-01T15:02:21.629596+05:30",
+    "status": "clean",
+    "seconds": 150,
+    "host_cpu_mean": 92.6,
+    "host_cpu_max": 100.0,
+    "peak_p95_latency_s": {
+      "inventory": 0.249,
+      "payment": 0.331,
+      "storefront": 0.484
+    },
+    "services_over_500ms": []
+  },
+  {
+    "scenario": "control_host_load",
+    "injected_at": "2026-11-01T15:07:02.062052+05:30",
+    "status": "clean",
+    "seconds": 150,
+    "host_cpu_mean": 92.3,
+    "host_cpu_max": 100.0,
+    "peak_p95_latency_s": {
+      "inventory": 0.247,
+      "payment": 0.331,
+      "storefront": 0.482
+    },
+    "services_over_500ms": []
+  },
+  {
+    "scenario": "control",
+    "injected_at": "2026-11-01T15:11:42.337338+05:30",
+    "status": "clean",
+    "seconds": 150,
+    "host_cpu_mean": 68.3,
+    "host_cpu_max": 100.0,
+    "peak_p95_latency_s": {
+      "inventory": 0.372,
+      "payment": 0.367,
+      "storefront": 0.489
+    },
+    "services_over_500ms": []
+  }
+]

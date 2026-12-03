@@ -1,0 +1,97 @@
+{
+  "at": "2026-11-01T14:15:00.578Z",
+  "browser": "Google Chrome, headless",
+  "runtime": "local",
+  "total_seconds": 208.5,
+  "summary": {
+    "incident_id": "9526bc2b-6aaa-467d-a724-260b909c39fe",
+    "detection_on_screen_seconds": 10.3,
+    "rules_top_cause": "db_unavailable",
+    "rules_support": "strong",
+    "remediation_result": "{ \"reachable\": true, \"host\": \"127.0.0.1\", \"port\": 5434 }",
+    "ai_seconds": 63.1,
+    "ai_status": "done",
+    "ai_llm_status": "ok",
+    "ai_model": "llama3.2:1b",
+    "ai_top_cause": "db_unavailable",
+    "ai_explanation": "Services that depend on the database report failed connections; their errors and any storefront failures follow from that. Model's reading: The inventory and payment logs show database connection failures, indicating a problem with the database connection.",
+    "ai_llm_error": null,
+    "incident_duration_seconds": 182.969,
+    "fault_run_status": "detected",
+    "detection_delay_seconds": 0.946786,
+    "other_incidents": []
+  },
+  "steps": [
+    {
+      "at_seconds": 16.5,
+      "name": "1. Overview starts healthy",
+      "pass": true,
+      "detail": "0 open, 5/5 healthy"
+    },
+    {
+      "at_seconds": 19.3,
+      "name": "2. Fault lab stopped the shop database",
+      "pass": true,
+      "detail": "batch 458901af-c2c4-4413-b5f4-040dabaa65ba"
+    },
+    {
+      "at_seconds": 29.7,
+      "name": "3. Incident appeared on screen with no reload",
+      "pass": true,
+      "detail": "Service unavailable on shop-db, critical, 10.3 s after injection"
+    },
+    {
+      "at_seconds": 64.3,
+      "name": "4. Rules name the injected cause first",
+      "pass": true,
+      "detail": "db_unavailable, strong evidence, 20 ms"
+    },
+    {
+      "at_seconds": 68.8,
+      "name": "5. Read-only database check ran after approval",
+      "pass": true,
+      "detail": "{ \"reachable\": true, \"host\": \"127.0.0.1\", \"port\": 5434 }"
+    },
+    {
+      "at_seconds": 132.1,
+      "name": "6. AI analysis finished; rules keep the top cause",
+      "pass": true,
+      "detail": "model status: ok, llama3.2:1b, 63.1 s"
+    },
+    {
+      "at_seconds": 202.1,
+      "name": "7. System recovered and the incident resolved itself",
+      "pass": true,
+      "detail": "open for 183 s, 5/5 healthy"
+    },
+    {
+      "at_seconds": 208.5,
+      "name": "8. Fault run recorded as detected",
+      "pass": true,
+      "detail": "delay 0.946786 s"
+    },
+    {
+      "at_seconds": 208.5,
+      "name": "9. No other incident opened during the demonstration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "at_seconds": 208.5,
+      "name": "10. No console errors or failed requests",
+      "pass": false,
+      "detail": "500 http://127.0.0.1:8000/api/v1/evaluation/summary | error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    }
+  ],
+  "problems": [
+    "500 http://127.0.0.1:8000/api/v1/evaluation/summary",
+    "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ],
+  "apiRetries": [
+    {
+      "at_seconds": 105.3,
+      "path": "/incidents/9526bc2b-6aaa-467d-a724-260b909c39fe",
+      "cause": "UND_ERR_SOCKET"
+    }
+  ]
+}

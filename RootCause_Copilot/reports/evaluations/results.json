@@ -1,0 +1,3213 @@
+{
+  "overall": {
+    "runtimes": [
+      "local"
+    ],
+    "fault_runs": 25,
+    "detected": 25,
+    "missed": 0,
+    "invalid_or_failed": 0,
+    "mean_detection_delay_seconds": 14.177,
+    "median_detection_delay_seconds": 14.191,
+    "control_runs": 6,
+    "false_positives": 0,
+    "false_positive_rate": 0.0,
+    "controls": {
+      "control": {
+        "runs": 3,
+        "false_positives": 0
+      },
+      "control_host_load": {
+        "runs": 3,
+        "false_positives": 0
+      }
+    },
+    "modes": [
+      {
+        "mode": "combined",
+        "model": "llama3.2:1b v2",
+        "analysed": 10,
+        "injected": 25,
+        "top1_correct": 7,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 2,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 1,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 6,
+          "document_at_3": 6,
+          "section_at_3": 6,
+          "mean_reciprocal_rank": 0.6
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 0,
+          "documents_cited": 0,
+          "documents_valid": 0,
+          "documents_relevant": 0,
+          "sections_relevant": 0,
+          "documents_fit_claim": 0,
+          "evidence_cited": 0,
+          "evidence_valid": 0,
+          "document_citation_validity": null,
+          "document_citation_accuracy": null,
+          "section_citation_accuracy": null,
+          "citation_fits_claim": null,
+          "document_citation_coverage": 0.0,
+          "evidence_citation_validity": null
+        },
+        "top1_accuracy": 0.7,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 0.28,
+        "mean_evidence_relevance": 0.817,
+        "mean_analysis_seconds": 64.73,
+        "mean_time_to_diagnosis_seconds": 80.695
+      },
+      {
+        "mode": "combined",
+        "model": "llama3.2:1b v2-rules-rank",
+        "analysed": 14,
+        "injected": 25,
+        "top1_correct": 14,
+        "top3_correct": 14,
+        "undetermined": 0,
+        "llm_failed": 2,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 1,
+        "retrieval": {
+          "scored": 14,
+          "document_at_1": 6,
+          "document_at_3": 6,
+          "section_at_3": 6,
+          "mean_reciprocal_rank": 0.429
+        },
+        "citations": {
+          "analyses": 14,
+          "analyses_citing_a_document": 0,
+          "documents_cited": 0,
+          "documents_valid": 0,
+          "documents_relevant": 0,
+          "sections_relevant": 0,
+          "documents_fit_claim": 0,
+          "evidence_cited": 0,
+          "evidence_valid": 0,
+          "document_citation_validity": null,
+          "document_citation_accuracy": null,
+          "section_citation_accuracy": null,
+          "citation_fits_claim": null,
+          "document_citation_coverage": 0.0,
+          "evidence_citation_validity": null
+        },
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 0.56,
+        "mean_evidence_relevance": 0.798,
+        "mean_analysis_seconds": 72.374,
+        "mean_time_to_diagnosis_seconds": 86.568
+      },
+      {
+        "mode": "combined",
+        "model": "llama3.2:1b v3-rules-rank",
+        "analysed": 10,
+        "injected": 25,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 7,
+          "document_at_3": 10,
+          "section_at_3": 10,
+          "mean_reciprocal_rank": 0.817
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 10,
+          "documents_cited": 30,
+          "documents_valid": 30,
+          "documents_relevant": 25,
+          "sections_relevant": 25,
+          "documents_fit_claim": 9,
+          "evidence_cited": 57,
+          "evidence_valid": 57,
+          "document_citation_validity": 1.0,
+          "document_citation_accuracy": 0.833,
+          "section_citation_accuracy": 0.833,
+          "citation_fits_claim": 0.3,
+          "document_citation_coverage": 1.0,
+          "evidence_citation_validity": 1.0
+        },
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 0.4,
+        "mean_evidence_relevance": 0.74,
+        "mean_analysis_seconds": 63.16,
+        "mean_time_to_diagnosis_seconds": 79.126
+      },
+      {
+        "mode": "combined",
+        "model": "qwen2.5:1.5b v2-rules-rank",
+        "analysed": 10,
+        "injected": 25,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 1,
+        "llm_no_valid_hypotheses": 7,
+        "citations_removed": 76,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 6,
+          "document_at_3": 6,
+          "section_at_3": 6,
+          "mean_reciprocal_rank": 0.6
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 0,
+          "documents_cited": 3,
+          "documents_valid": 0,
+          "documents_relevant": 0,
+          "sections_relevant": 0,
+          "documents_fit_claim": 0,
+          "evidence_cited": 0,
+          "evidence_valid": 0,
+          "document_citation_validity": 0.0,
+          "document_citation_accuracy": 0.0,
+          "section_citation_accuracy": 0.0,
+          "citation_fits_claim": 0.0,
+          "document_citation_coverage": 0.0,
+          "evidence_citation_validity": null
+        },
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 0.4,
+        "mean_evidence_relevance": 0.863,
+        "mean_analysis_seconds": 57.585,
+        "mean_time_to_diagnosis_seconds": 73.55
+      },
+      {
+        "mode": "llm",
+        "model": "llama3.2:1b v2",
+        "analysed": 10,
+        "injected": 25,
+        "top1_correct": 3,
+        "top3_correct": 5,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 1,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 0.3,
+        "top3_accuracy": 0.5,
+        "top1_accuracy_all_injected": 0.12,
+        "mean_evidence_relevance": 0.583,
+        "mean_analysis_seconds": 53.935,
+        "mean_time_to_diagnosis_seconds": 69.9
+      },
+      {
+        "mode": "llm",
+        "model": "qwen2.5:1.5b v2",
+        "analysed": 10,
+        "injected": 25,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "undetermined": 7,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 7,
+        "citations_removed": 92,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 0.1,
+        "top3_accuracy": 0.1,
+        "top1_accuracy_all_injected": 0.04,
+        "mean_evidence_relevance": 0.132,
+        "mean_analysis_seconds": 43.308,
+        "mean_time_to_diagnosis_seconds": 59.273
+      },
+      {
+        "mode": "rules",
+        "model": null,
+        "analysed": 11,
+        "injected": 25,
+        "top1_correct": 11,
+        "top3_correct": 11,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 0.44,
+        "mean_evidence_relevance": 0.945,
+        "mean_analysis_seconds": 0.026,
+        "mean_time_to_diagnosis_seconds": 14.181
+      },
+      {
+        "mode": "rules",
+        "model": "rules-v2",
+        "analysed": 25,
+        "injected": 25,
+        "top1_correct": 25,
+        "top3_correct": 25,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.952,
+        "mean_analysis_seconds": 0.019,
+        "mean_time_to_diagnosis_seconds": 14.196
+      }
+    ],
+    "per_scenario": [
+      {
+        "scenario": "container_restart",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "cpu_pressure",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "database_failure",
+        "injected": 6,
+        "detected": 6,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 6,
+            "top3": 6,
+            "analysed": 6
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 5,
+            "top3": 5,
+            "analysed": 5
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "http_500",
+        "injected": 3,
+        "detected": 3,
+        "modes": {
+          "rules": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "rules (rules-v2)": {
+            "top1": 3,
+            "top3": 3,
+            "analysed": 3
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "invalid_config",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "memory_pressure",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "network_latency",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "packet_loss",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "pod_crash",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "readiness_failure",
+        "injected": 2,
+        "detected": 2,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 2,
+            "top3": 2,
+            "analysed": 2
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      }
+    ]
+  },
+  "current_batch": {
+    "runtimes": [
+      "local"
+    ],
+    "fault_runs": 10,
+    "detected": 10,
+    "missed": 0,
+    "invalid_or_failed": 0,
+    "mean_detection_delay_seconds": 15.965,
+    "median_detection_delay_seconds": 18.913,
+    "control_runs": 2,
+    "false_positives": 0,
+    "false_positive_rate": 0.0,
+    "controls": {
+      "control": {
+        "runs": 1,
+        "false_positives": 0
+      },
+      "control_host_load": {
+        "runs": 1,
+        "false_positives": 0
+      }
+    },
+    "modes": [
+      {
+        "mode": "combined",
+        "model": "llama3.2:1b v2",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 7,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 2,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 1,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 6,
+          "document_at_3": 6,
+          "section_at_3": 6,
+          "mean_reciprocal_rank": 0.6
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 0,
+          "documents_cited": 0,
+          "documents_valid": 0,
+          "documents_relevant": 0,
+          "sections_relevant": 0,
+          "documents_fit_claim": 0,
+          "evidence_cited": 0,
+          "evidence_valid": 0,
+          "document_citation_validity": null,
+          "document_citation_accuracy": null,
+          "section_citation_accuracy": null,
+          "citation_fits_claim": null,
+          "document_citation_coverage": 0.0,
+          "evidence_citation_validity": null
+        },
+        "top1_accuracy": 0.7,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 0.7,
+        "mean_evidence_relevance": 0.817,
+        "mean_analysis_seconds": 64.73,
+        "mean_time_to_diagnosis_seconds": 80.695
+      },
+      {
+        "mode": "combined",
+        "model": "llama3.2:1b v2-rules-rank",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 2,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 1,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 6,
+          "document_at_3": 6,
+          "section_at_3": 6,
+          "mean_reciprocal_rank": 0.6
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 0,
+          "documents_cited": 0,
+          "documents_valid": 0,
+          "documents_relevant": 0,
+          "sections_relevant": 0,
+          "documents_fit_claim": 0,
+          "evidence_cited": 0,
+          "evidence_valid": 0,
+          "document_citation_validity": null,
+          "document_citation_accuracy": null,
+          "section_citation_accuracy": null,
+          "citation_fits_claim": null,
+          "document_citation_coverage": 0.0,
+          "evidence_citation_validity": null
+        },
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.792,
+        "mean_analysis_seconds": 71.344,
+        "mean_time_to_diagnosis_seconds": 87.309
+      },
+      {
+        "mode": "combined",
+        "model": "llama3.2:1b v3-rules-rank",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 7,
+          "document_at_3": 10,
+          "section_at_3": 10,
+          "mean_reciprocal_rank": 0.817
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 10,
+          "documents_cited": 30,
+          "documents_valid": 30,
+          "documents_relevant": 25,
+          "sections_relevant": 25,
+          "documents_fit_claim": 9,
+          "evidence_cited": 57,
+          "evidence_valid": 57,
+          "document_citation_validity": 1.0,
+          "document_citation_accuracy": 0.833,
+          "section_citation_accuracy": 0.833,
+          "citation_fits_claim": 0.3,
+          "document_citation_coverage": 1.0,
+          "evidence_citation_validity": 1.0
+        },
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.74,
+        "mean_analysis_seconds": 63.16,
+        "mean_time_to_diagnosis_seconds": 79.126
+      },
+      {
+        "mode": "combined",
+        "model": "qwen2.5:1.5b v2-rules-rank",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 1,
+        "llm_no_valid_hypotheses": 7,
+        "citations_removed": 76,
+        "retrieval": {
+          "scored": 10,
+          "document_at_1": 6,
+          "document_at_3": 6,
+          "section_at_3": 6,
+          "mean_reciprocal_rank": 0.6
+        },
+        "citations": {
+          "analyses": 10,
+          "analyses_citing_a_document": 0,
+          "documents_cited": 3,
+          "documents_valid": 0,
+          "documents_relevant": 0,
+          "sections_relevant": 0,
+          "documents_fit_claim": 0,
+          "evidence_cited": 0,
+          "evidence_valid": 0,
+          "document_citation_validity": 0.0,
+          "document_citation_accuracy": 0.0,
+          "section_citation_accuracy": 0.0,
+          "citation_fits_claim": 0.0,
+          "document_citation_coverage": 0.0,
+          "evidence_citation_validity": null
+        },
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.863,
+        "mean_analysis_seconds": 57.585,
+        "mean_time_to_diagnosis_seconds": 73.55
+      },
+      {
+        "mode": "llm",
+        "model": "llama3.2:1b v2",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 3,
+        "top3_correct": 5,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 1,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 0.3,
+        "top3_accuracy": 0.5,
+        "top1_accuracy_all_injected": 0.3,
+        "mean_evidence_relevance": 0.583,
+        "mean_analysis_seconds": 53.935,
+        "mean_time_to_diagnosis_seconds": 69.9
+      },
+      {
+        "mode": "llm",
+        "model": "qwen2.5:1.5b v2",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 1,
+        "top3_correct": 1,
+        "undetermined": 7,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 7,
+        "citations_removed": 92,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 0.1,
+        "top3_accuracy": 0.1,
+        "top1_accuracy_all_injected": 0.1,
+        "mean_evidence_relevance": 0.132,
+        "mean_analysis_seconds": 43.308,
+        "mean_time_to_diagnosis_seconds": 59.273
+      },
+      {
+        "mode": "rules",
+        "model": "rules-v2",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.94,
+        "mean_analysis_seconds": 0.018,
+        "mean_time_to_diagnosis_seconds": 15.984
+      }
+    ],
+    "per_scenario": [
+      {
+        "scenario": "container_restart",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "cpu_pressure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "database_failure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "http_500",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "invalid_config",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "memory_pressure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "network_latency",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "packet_loss",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "pod_crash",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "readiness_failure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 1,
+            "analysed": 1
+          },
+          "llm (llama3.2:1b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "llm (qwen2.5:1.5b v2)": {
+            "top1": 0,
+            "top3": 0,
+            "analysed": 1
+          },
+          "combined (qwen2.5:1.5b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v2-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "combined (llama3.2:1b v3-rules-rank)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      }
+    ]
+  },
+  "baseline_batch": {
+    "runtimes": [
+      "local"
+    ],
+    "fault_runs": 10,
+    "detected": 10,
+    "missed": 0,
+    "invalid_or_failed": 0,
+    "mean_detection_delay_seconds": 12.356,
+    "median_detection_delay_seconds": 13.343,
+    "control_runs": 1,
+    "false_positives": 0,
+    "false_positive_rate": 0.0,
+    "controls": {
+      "control": {
+        "runs": 1,
+        "false_positives": 0
+      }
+    },
+    "modes": [
+      {
+        "mode": "rules",
+        "model": null,
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.94,
+        "mean_analysis_seconds": 0.024,
+        "mean_time_to_diagnosis_seconds": 12.38
+      },
+      {
+        "mode": "rules",
+        "model": "rules-v2",
+        "analysed": 10,
+        "injected": 10,
+        "top1_correct": 10,
+        "top3_correct": 10,
+        "undetermined": 0,
+        "llm_failed": 0,
+        "llm_no_valid_hypotheses": 0,
+        "citations_removed": 0,
+        "retrieval": null,
+        "citations": null,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "top1_accuracy_all_injected": 1.0,
+        "mean_evidence_relevance": 0.94,
+        "mean_analysis_seconds": 0.009,
+        "mean_time_to_diagnosis_seconds": 12.365
+      }
+    ],
+    "per_scenario": [
+      {
+        "scenario": "container_restart",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "cpu_pressure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "database_failure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "http_500",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "invalid_config",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "memory_pressure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "network_latency",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "packet_loss",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "pod_crash",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      },
+      {
+        "scenario": "readiness_failure",
+        "injected": 1,
+        "detected": 1,
+        "modes": {
+          "rules": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          },
+          "rules (rules-v2)": {
+            "top1": 1,
+            "top3": 1,
+            "analysed": 1
+          }
+        }
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "86a565c4-fff1-4c98-9309-b157ddd0fc12",
+      "scenario": "readiness_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure",
+        "dependency_failure",
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 49.448
+    },
+    {
+      "id": "b9afadf5-5c1d-4bd3-9599-662e3976f383",
+      "scenario": "http_500",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure",
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 88.922
+    },
+    {
+      "id": "16591200-9b3b-4160-bdc7-94df9cc6b643",
+      "scenario": "invalid_config",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 54.143
+    },
+    {
+      "id": "9dec0e30-be21-4374-8197-ed31cb277fee",
+      "scenario": "packet_loss",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency",
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.25,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 68.227
+    },
+    {
+      "id": "0d3cb1e7-8a4e-4daf-9252-caf03bdf073a",
+      "scenario": "network_latency",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency",
+        "cpu_saturation"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.2,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 59.111
+    },
+    {
+      "id": "e2a0fd5f-4cd7-46b4-b7d0-17aeb06db7f9",
+      "scenario": "memory_pressure",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.75,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 60.858
+    },
+    {
+      "id": "081d22c6-2f15-4ac8-918a-9bd2da46a39b",
+      "scenario": "cpu_pressure",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation",
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 66.195
+    },
+    {
+      "id": "d61987aa-e37f-41ff-9173-73713bd6b367",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.6,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 49.139
+    },
+    {
+      "id": "cc72607e-6b9c-4147-998a-0f582fe7138b",
+      "scenario": "container_restart",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 75.616
+    },
+    {
+      "id": "72b137b5-2f29-4d6f-ab22-85e21ad87fdf",
+      "scenario": "pod_crash",
+      "mode": "combined",
+      "model": "llama3.2:1b v3-rules-rank",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.6,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 59.945
+    },
+    {
+      "id": "63e8fb3d-f87f-493c-a7a6-a5c3581160cc",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "invalid_config"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.75,
+      "detection_delay_s": 13.925561,
+      "diagnosis_time_s": 68.89
+    },
+    {
+      "id": "c5dc80d3-96d8-4c7c-9cb5-3c8d138907f2",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 13.925561,
+      "diagnosis_time_s": 0.027
+    },
+    {
+      "id": "cf534a88-fdf1-48a5-9f36-f03d725c8193",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.75,
+      "detection_delay_s": 9.709206,
+      "diagnosis_time_s": 67.023
+    },
+    {
+      "id": "bdc6db63-fbb9-4c94-bc91-d61b4c2149f0",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 9.709206,
+      "diagnosis_time_s": 0.026
+    },
+    {
+      "id": "1ef54f87-2462-4d1c-b315-3fec9df65440",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "host_resource_pressure",
+        "dependency_failure",
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.75,
+      "detection_delay_s": 0.946786,
+      "diagnosis_time_s": 60.747
+    },
+    {
+      "id": "5a38c72c-5d45-4175-9b50-b56c0d6067b5",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "host_resource_pressure",
+        "invalid_config"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 14.492981,
+      "diagnosis_time_s": 103.133
+    },
+    {
+      "id": "81a8b841-1d32-4040-8b7c-0577c76cd537",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "host_resource_pressure",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 0.946786,
+      "diagnosis_time_s": 0.02
+    },
+    {
+      "id": "b9911913-fc74-4203-a55c-6b954440d01e",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "host_resource_pressure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 14.492981,
+      "diagnosis_time_s": 0.056
+    },
+    {
+      "id": "ca9b306a-1075-4e61-bfe0-db4308bac324",
+      "scenario": "packet_loss",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "application_error"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 0.16666666666666666,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 31.025
+    },
+    {
+      "id": "2e580ba1-9d8d-46d3-94c3-336c536ddc37",
+      "scenario": "cpu_pressure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation",
+        "host_resource_pressure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.3333333333333333,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 63.447
+    },
+    {
+      "id": "cdd48b62-9f7d-40d1-a66a-2e00620f37c5",
+      "scenario": "cpu_pressure",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 48.59
+    },
+    {
+      "id": "8db1b9a3-dbc5-4ca0-9e83-811258ed444e",
+      "scenario": "cpu_pressure",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 56.61
+    },
+    {
+      "id": "872fdd1a-ea82-4854-9260-e5a24426ebb6",
+      "scenario": "memory_pressure",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.5,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 56.039
+    },
+    {
+      "id": "da653282-12d8-4806-b52a-f0de970e8aff",
+      "scenario": "memory_pressure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 60.139
+    },
+    {
+      "id": "b8b136da-d011-40d5-ace6-7c6d4b40693b",
+      "scenario": "memory_pressure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 60.992
+    },
+    {
+      "id": "60231897-7b73-4b99-801e-2df3f108a179",
+      "scenario": "memory_pressure",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 75.831
+    },
+    {
+      "id": "c8d5e817-1c21-44fb-b8dc-8da7843e7ff0",
+      "scenario": "memory_pressure",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 54.409
+    },
+    {
+      "id": "e30e7f21-da4e-45c6-9753-50d6b06c1f43",
+      "scenario": "network_latency",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 76.93
+    },
+    {
+      "id": "7318f559-4be9-4671-9089-2ec382a5b244",
+      "scenario": "network_latency",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "dependency_failure"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 0.5,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 50.239
+    },
+    {
+      "id": "bd42c66c-149e-4c83-b989-619f83f2c752",
+      "scenario": "network_latency",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency",
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.3333333333333333,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 52.468
+    },
+    {
+      "id": "e251cc4c-fb97-464c-aa83-be54e0a2ed52",
+      "scenario": "network_latency",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency",
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.3333333333333333,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 58.325
+    },
+    {
+      "id": "81781520-dd32-4af0-be40-e7b78ab4c80e",
+      "scenario": "network_latency",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.0,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 28.984
+    },
+    {
+      "id": "7779dca0-2797-4337-aa22-bf126282d2cc",
+      "scenario": "packet_loss",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.4,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 66.562
+    },
+    {
+      "id": "77535edd-0478-4c6e-88cb-a1d42843ab90",
+      "scenario": "packet_loss",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "network_latency",
+        "packet_loss"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "evidence_relevance": 0.5,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 49.711
+    },
+    {
+      "id": "c82063c8-98ea-4561-9a4d-988521e6ad61",
+      "scenario": "packet_loss",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "pod_terminated",
+        "host_resource_pressure"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 0.0,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 54.558
+    },
+    {
+      "id": "1535a2e2-2380-44ba-bb9d-160eaf652d55",
+      "scenario": "packet_loss",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.4,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 56.665
+    },
+    {
+      "id": "4865ecd4-edc2-4470-8d67-8481c01d8790",
+      "scenario": "invalid_config",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 63.236
+    },
+    {
+      "id": "199d2d98-3798-4827-a908-9c5212790a26",
+      "scenario": "invalid_config",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 55.297
+    },
+    {
+      "id": "bd530d31-d832-437e-9888-d63d541e0d7c",
+      "scenario": "invalid_config",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 56.001
+    },
+    {
+      "id": "23bebfc9-9eb2-4a0f-b2b4-c960ca8ff720",
+      "scenario": "invalid_config",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 68.793
+    },
+    {
+      "id": "a431b035-aa15-4348-a440-d26fa31b714d",
+      "scenario": "invalid_config",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 60.893
+    },
+    {
+      "id": "11faa783-cce2-413d-b612-25f267ccd8af",
+      "scenario": "http_500",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "host_resource_pressure",
+        "memory_exhaustion"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 0.0,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 55.316
+    },
+    {
+      "id": "2d58834e-75e4-498a-8a45-d580c8363336",
+      "scenario": "http_500",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "application_error",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 32.273
+    },
+    {
+      "id": "5a905a86-526c-4aeb-b964-91ef496d2fa4",
+      "scenario": "http_500",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 82.795
+    },
+    {
+      "id": "c2bd6657-e9fa-4cec-a0d0-e6b172167245",
+      "scenario": "http_500",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 44.615
+    },
+    {
+      "id": "2371404a-8866-41c3-b72a-702359197b2d",
+      "scenario": "http_500",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 113.974
+    },
+    {
+      "id": "570f258e-6b73-4a56-aff1-c2739c5d5455",
+      "scenario": "readiness_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "dependency_failure",
+        "memory_exhaustion",
+        "readiness_failure"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 51.049
+    },
+    {
+      "id": "efbda27f-75c7-4a5e-84b2-50d128fbcb79",
+      "scenario": "readiness_failure",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "app_crash",
+        "dependency_failure"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 45.721
+    },
+    {
+      "id": "866fea5a-06bc-41e6-8524-4369ea18a7a0",
+      "scenario": "readiness_failure",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 30.044
+    },
+    {
+      "id": "7a1bf638-dbec-44ee-bd12-c8f1fef01571",
+      "scenario": "readiness_failure",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 38.248
+    },
+    {
+      "id": "f1069311-dea2-462f-a6c2-c3179a49ab0e",
+      "scenario": "readiness_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure",
+        "dependency_failure",
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 56.279
+    },
+    {
+      "id": "93e10fee-9f19-427a-a2a0-064c8dde6ace",
+      "scenario": "pod_crash",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 46.967
+    },
+    {
+      "id": "d3ed8326-be00-4400-8679-ead8575d6812",
+      "scenario": "pod_crash",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 66.424
+    },
+    {
+      "id": "9273712d-febc-4078-88df-768eb82595b3",
+      "scenario": "pod_crash",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 61.997
+    },
+    {
+      "id": "9191a4da-39d3-4f3d-9916-224e1cbbcc64",
+      "scenario": "pod_crash",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 38.872
+    },
+    {
+      "id": "7c7a21d2-ed51-48ee-a079-0acb2eed1ae7",
+      "scenario": "pod_crash",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 41.608
+    },
+    {
+      "id": "7ddcb99c-356a-44aa-9c7d-0b653d9e3e32",
+      "scenario": "container_restart",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "pod_terminated",
+        "app_crash"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 65.623
+    },
+    {
+      "id": "130abeaa-3039-40c1-ba23-123f4516bd7d",
+      "scenario": "container_restart",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "pod_terminated",
+        "app_crash"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 68.425
+    },
+    {
+      "id": "dcfe3c23-d80b-4382-8053-0fbd8a4831ab",
+      "scenario": "container_restart",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash",
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.8571428571428571,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 67.051
+    },
+    {
+      "id": "549c00fc-27cd-4b96-bfc2-ded5afc86503",
+      "scenario": "container_restart",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "app_crash",
+      "predicted_causes": [],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": null,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 44.558
+    },
+    {
+      "id": "37d77b02-6741-44ae-a897-87a7b2f72a27",
+      "scenario": "container_restart",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 58.289
+    },
+    {
+      "id": "46d2f160-008d-4e96-95d5-c9b0d9cbab64",
+      "scenario": "database_failure",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "pod_terminated",
+        "app_crash"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 0.5,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 52.19
+    },
+    {
+      "id": "5b01a9b5-dc38-4052-b4c4-15a338423718",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 90.52
+    },
+    {
+      "id": "23566c28-394f-4d5b-8a55-b203beec9f4b",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 113.813
+    },
+    {
+      "id": "d4622679-043e-4ecb-bfff-838e6c4c778c",
+      "scenario": "database_failure",
+      "mode": "llm",
+      "model": "qwen2.5:1.5b v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "evidence_relevance": 0.23076923076923078,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 61.088
+    },
+    {
+      "id": "783dbc93-ac3a-476e-bb81-ac7f19c4a35d",
+      "scenario": "database_failure",
+      "mode": "combined",
+      "model": "qwen2.5:1.5b v2-rules-rank",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.23076923076923078,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 61.858
+    },
+    {
+      "id": "035ddbc9-2570-474f-b378-9b7b06e618a2",
+      "scenario": "cpu_pressure",
+      "mode": "combined",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation",
+        "host_resource_pressure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.3333333333333333,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 56.973
+    },
+    {
+      "id": "73761b3d-0855-44db-bac9-5d5834150930",
+      "scenario": "cpu_pressure",
+      "mode": "llm",
+      "model": "llama3.2:1b v2",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "app_crash",
+        "cpu_saturation"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "evidence_relevance": 0.3333333333333333,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 56.694
+    },
+    {
+      "id": "2cf3a7a0-c39f-4b89-a5a2-1c715d1b6849",
+      "scenario": "readiness_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 20.383997,
+      "diagnosis_time_s": 0.011
+    },
+    {
+      "id": "320103a8-d5fd-40b4-823f-ebb7774d52ab",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.432513,
+      "diagnosis_time_s": 0.017
+    },
+    {
+      "id": "82dccbc5-8b0c-406d-bfe9-f4c13d66d209",
+      "scenario": "invalid_config",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.001311,
+      "diagnosis_time_s": 0.033
+    },
+    {
+      "id": "ea1c7075-dc4f-4851-a7a8-fef3532bd459",
+      "scenario": "packet_loss",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.4,
+      "detection_delay_s": 20.233654,
+      "diagnosis_time_s": 0.021
+    },
+    {
+      "id": "209fd7f4-90aa-4edc-8828-e07c3b9e135f",
+      "scenario": "network_latency",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 28.513843,
+      "diagnosis_time_s": 0.022
+    },
+    {
+      "id": "61dd35be-23aa-4b90-9326-65fcc67fe868",
+      "scenario": "memory_pressure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.392584,
+      "diagnosis_time_s": 0.016
+    },
+    {
+      "id": "394371ee-6944-44ba-a9ec-01bf02a681d8",
+      "scenario": "cpu_pressure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 35.460259,
+      "diagnosis_time_s": 0.014
+    },
+    {
+      "id": "23470b39-a267-4c4e-afc1-f1ea23469652",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 6.123297,
+      "diagnosis_time_s": 0.01
+    },
+    {
+      "id": "7883690b-2e4f-489a-8afa-090ba7d3c8f1",
+      "scenario": "container_restart",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.752104,
+      "diagnosis_time_s": 0.012
+    },
+    {
+      "id": "eb820ff4-3496-4ae9-8571-b69b1c5f3983",
+      "scenario": "pod_crash",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 0.360281,
+      "diagnosis_time_s": 0.028
+    },
+    {
+      "id": "a1e0ca31-4c23-466e-9283-d7cb3ea71548",
+      "scenario": "invalid_config",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 3.377046,
+      "diagnosis_time_s": 0.011
+    },
+    {
+      "id": "54705851-45e5-44db-b0aa-3976a4c1e16e",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.878055,
+      "diagnosis_time_s": 0.009
+    },
+    {
+      "id": "c01b42d8-9872-4ea7-8ade-b2fa4f9fba6f",
+      "scenario": "readiness_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 5.537584,
+      "diagnosis_time_s": 0.006
+    },
+    {
+      "id": "9aabec92-409c-4d35-853e-7ee59d9fe30b",
+      "scenario": "pod_crash",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 12.494474,
+      "diagnosis_time_s": 0.006
+    },
+    {
+      "id": "28bc036f-33fc-4375-b33d-2b6559bc436f",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 32.149464,
+      "diagnosis_time_s": 0.063
+    },
+    {
+      "id": "3a6b75a7-7edf-485b-a25a-c4205ad79949",
+      "scenario": "packet_loss",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.4,
+      "detection_delay_s": 20.803114,
+      "diagnosis_time_s": 0.009
+    },
+    {
+      "id": "4d374eab-8a7a-4408-8acd-630cafe4798b",
+      "scenario": "network_latency",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 14.190577,
+      "diagnosis_time_s": 0.005
+    },
+    {
+      "id": "eec0f520-514a-4d0f-ad45-e9fc0967279b",
+      "scenario": "memory_pressure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.296771,
+      "diagnosis_time_s": 0.008
+    },
+    {
+      "id": "600851e7-bb3d-49a6-9081-1eaeda47505e",
+      "scenario": "cpu_pressure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.257722,
+      "diagnosis_time_s": 0.007
+    },
+    {
+      "id": "9c9de54d-4d0d-4c1f-974b-eff79f504fed",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.180641,
+      "diagnosis_time_s": 0.009
+    },
+    {
+      "id": "302bd1c6-a908-4550-a276-137abfff218e",
+      "scenario": "container_restart",
+      "mode": "rules",
+      "model": "rules-v2",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 5.541596,
+      "diagnosis_time_s": 0.021
+    },
+    {
+      "id": "95152898-17d2-41e6-b7a0-e4001a3e282b",
+      "scenario": "readiness_failure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "readiness_failure",
+      "predicted_causes": [
+        "readiness_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 5.537584,
+      "diagnosis_time_s": 0.013
+    },
+    {
+      "id": "c10ee924-130a-47c5-b6cc-8aaf2eeeb590",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "app_crash",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.878055,
+      "diagnosis_time_s": 0.031
+    },
+    {
+      "id": "07d52532-eaf0-4ad4-9ea2-9cf8feecebe0",
+      "scenario": "invalid_config",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "invalid_config",
+      "predicted_causes": [
+        "invalid_config",
+        "network_latency",
+        "app_crash",
+        "packet_loss"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 3.377046,
+      "diagnosis_time_s": 0.038
+    },
+    {
+      "id": "b6578b1b-b27a-4063-82c2-a0c07d511f19",
+      "scenario": "packet_loss",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "packet_loss",
+      "predicted_causes": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 0.4,
+      "detection_delay_s": 20.803114,
+      "diagnosis_time_s": 0.019
+    },
+    {
+      "id": "a3684560-f4ad-4cdf-9523-0712e343514d",
+      "scenario": "network_latency",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "network_latency",
+      "predicted_causes": [
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 14.190577,
+      "diagnosis_time_s": 0.017
+    },
+    {
+      "id": "b011e29e-7362-48f3-9a6b-1e53ac2afa6f",
+      "scenario": "memory_pressure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "memory_exhaustion",
+      "predicted_causes": [
+        "memory_exhaustion",
+        "packet_loss"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 19.296771,
+      "diagnosis_time_s": 0.014
+    },
+    {
+      "id": "b30932a6-37a3-4566-924c-1fd3023c7e5e",
+      "scenario": "cpu_pressure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "cpu_saturation",
+      "predicted_causes": [
+        "cpu_saturation",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 18.257722,
+      "diagnosis_time_s": 0.018
+    },
+    {
+      "id": "4ebe6ca6-fcae-4774-9ef9-28d2f4fcf5b8",
+      "scenario": "database_failure",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "db_unavailable",
+      "predicted_causes": [
+        "db_unavailable",
+        "app_crash",
+        "packet_loss",
+        "network_latency"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 4.180641,
+      "diagnosis_time_s": 0.029
+    },
+    {
+      "id": "c2b4d564-d7ee-4739-bcbd-685f32abaa59",
+      "scenario": "container_restart",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "app_crash",
+      "predicted_causes": [
+        "app_crash",
+        "network_latency",
+        "packet_loss"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 5.541596,
+      "diagnosis_time_s": 0.021
+    },
+    {
+      "id": "f4144189-3497-4075-950a-b89bfbd9b1ec",
+      "scenario": "pod_crash",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "pod_terminated",
+      "predicted_causes": [
+        "pod_terminated"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 12.494474,
+      "diagnosis_time_s": 0.039
+    },
+    {
+      "id": "722e64a2-0954-4f30-9c41-320bd4238db4",
+      "scenario": "http_500",
+      "mode": "rules",
+      "model": "",
+      "expected_cause": "application_error",
+      "predicted_causes": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "evidence_relevance": 1.0,
+      "detection_delay_s": 32.149464,
+      "diagnosis_time_s": 0.046
+    }
+  ]
+}

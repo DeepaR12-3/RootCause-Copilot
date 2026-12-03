@@ -1,0 +1,28 @@
+﻿{
+ "baseline": null,
+ "evidence_only": {
+  "incidents": 10,
+  "document_at_1": 6,
+  "document_at_3": 8,
+  "section_at_3": 8,
+  "mean_reciprocal_rank": 0.683
+ },
+ "with_rules": {
+  "incidents": 10,
+  "document_at_1": 7,
+  "document_at_3": 9,
+  "section_at_3": 9,
+  "mean_reciprocal_rank": 0.8
+ }
+}
+pod_crash: llm=ok 27.4s prompt_tokens=719 output_tokens=85 cited=['D2'] removed=['D1'] error=
+container_restart: llm=ok 36.6s prompt_tokens=768 output_tokens=150 cited=['D1', 'D2'] removed=[] error=
+database_failure: llm=ok 33.8s prompt_tokens=700 output_tokens=98 cited=['D1', 'D2'] removed=[] error=
+cpu_pressure: llm=failed 10806.7s prompt_tokens=None output_tokens=None cited=[] removed=None error=Ollama returned 500: {"error":"timed out waiting for llama-server to start - "}
+memory_pressure: llm=ok 9947.2s prompt_tokens=795 output_tokens=88 cited=['D1', 'D2'] removed=[] error=
+network_latency: llm=ok 36.0s prompt_tokens=714 output_tokens=90 cited=['D1', 'D2'] removed=[] error=
+packet_loss: llm=ok 38.0s prompt_tokens=726 output_tokens=87 cited=['D1', 'D2'] removed=[] error=
+invalid_config: llm=ok 49.3s prompt_tokens=706 output_tokens=184 cited=['D1', 'D2'] removed=[] error=
+http_500: llm=ok 43.4s prompt_tokens=686 output_tokens=104 cited=['D1', 'D2'] removed=[] error=
+readiness_failure: llm=ok 36.1s prompt_tokens=536 output_tokens=93 cited=['D1', 'D2'] removed=[] error=
+D:\New\Projects\RootCause Copilot\reports\evaluations\rag_evaluation.md

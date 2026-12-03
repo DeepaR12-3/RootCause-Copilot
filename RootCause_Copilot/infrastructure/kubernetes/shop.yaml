@@ -1,0 +1,237 @@
+# Sample application: three services, a database and a traffic generator.
+# Every container has probes and resource limits, sized for an 8 GB laptop.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shop
+  labels:
+    purpose: rootcause-sample-app
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shop-config
+  namespace: shop
+data:
+  INVENTORY_URL: "http://inventory:8080"
+  PAYMENT_URL: "http://payment:8080"
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://jaeger.observability:4318"
+  # Fault switches exist only because this namespace is a test environment.
+  FAULTS_ENABLED: "true"
+  MEMORY_LIMIT_MB: "192"
+  PAYMENT_TIMEOUT_SECONDS: "5"
+  STOCK_RESERVE_TTL_SECONDS: "300"
+  REQUEST_LIMIT_PER_MINUTE: "6000"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: storefront
+  namespace: shop
+  labels: {app: storefront}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: storefront}
+  template:
+    metadata:
+      labels: {app: storefront}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+    spec:
+      containers:
+        - name: app
+          image: rootcause/storefront:1.0
+          imagePullPolicy: Never
+          ports: [{containerPort: 8080}]
+          envFrom: [{configMapRef: {name: shop-config}}]
+          securityContext: {allowPrivilegeEscalation: false, runAsNonRoot: true, runAsUser: 1000}
+          resources:
+            requests: {cpu: 30m, memory: 96Mi}
+            limits: {cpu: 500m, memory: 192Mi}
+          readinessProbe:
+            httpGet: {path: /ready, port: 8080}
+            initialDelaySeconds: 8
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: {path: /health, port: 8080}
+            initialDelaySeconds: 20
+            periodSeconds: 10
+            failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: storefront
+  namespace: shop
+spec:
+  selector: {app: storefront}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory
+  namespace: shop
+  labels: {app: inventory}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: inventory}
+  template:
+    metadata:
+      labels: {app: inventory}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+    spec:
+      containers:
+        - name: app
+          image: rootcause/inventory:1.0
+          imagePullPolicy: Never
+          ports: [{containerPort: 8080}]
+          envFrom: [{configMapRef: {name: shop-config}}]
+          env:
+            - name: SHOP_DB_URL
+              valueFrom: {secretKeyRef: {name: shop-db-credentials, key: url}}
+          securityContext: {allowPrivilegeEscalation: false, runAsNonRoot: true, runAsUser: 1000}
+          resources:
+            requests: {cpu: 30m, memory: 96Mi}
+            limits: {cpu: 500m, memory: 192Mi}
+          readinessProbe:
+            httpGet: {path: /ready, port: 8080}
+            initialDelaySeconds: 8
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: {path: /health, port: 8080}
+            initialDelaySeconds: 20
+            periodSeconds: 10
+            failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: inventory
+  namespace: shop
+spec:
+  selector: {app: inventory}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payment
+  namespace: shop
+  labels: {app: payment}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: payment}
+  template:
+    metadata:
+      labels: {app: payment}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+    spec:
+      containers:
+        - name: app
+          image: rootcause/payment:1.0
+          imagePullPolicy: Never
+          ports: [{containerPort: 8080}]
+          envFrom: [{configMapRef: {name: shop-config}}]
+          env:
+            - name: SHOP_DB_URL
+              valueFrom: {secretKeyRef: {name: shop-db-credentials, key: url}}
+          securityContext: {allowPrivilegeEscalation: false, runAsNonRoot: true, runAsUser: 1000}
+          resources:
+            requests: {cpu: 30m, memory: 96Mi}
+            limits: {cpu: 500m, memory: 192Mi}
+          readinessProbe:
+            httpGet: {path: /ready, port: 8080}
+            initialDelaySeconds: 8
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: {path: /health, port: 8080}
+            initialDelaySeconds: 20
+            periodSeconds: 10
+            failureThreshold: 3
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: payment
+  namespace: shop
+spec:
+  selector: {app: payment}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shop-db
+  namespace: shop
+  labels: {app: shop-db}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: shop-db}
+  template:
+    metadata:
+      labels: {app: shop-db}
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:17-alpine
+          args: ["-c", "shared_buffers=16MB", "-c", "max_connections=20"]
+          ports: [{containerPort: 5432}]
+          env:
+            - {name: POSTGRES_USER, value: shop}
+            - {name: POSTGRES_DB, value: shop}
+            - name: POSTGRES_PASSWORD
+              valueFrom: {secretKeyRef: {name: shop-db-credentials, key: password}}
+          resources:
+            requests: {cpu: 30m, memory: 64Mi}
+            limits: {cpu: 500m, memory: 128Mi}
+          readinessProbe:
+            exec: {command: ["pg_isready", "-U", "shop"]}
+            periodSeconds: 5
+          livenessProbe:
+            exec: {command: ["pg_isready", "-U", "shop"]}
+            initialDelaySeconds: 20
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: shop-db
+  namespace: shop
+spec:
+  selector: {app: shop-db}
+  ports: [{port: 5432, targetPort: 5432}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: traffic-generator
+  namespace: shop
+  labels: {app: traffic-generator}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: traffic-generator}
+  template:
+    metadata:
+      labels: {app: traffic-generator}
+    spec:
+      containers:
+        - name: app
+          image: rootcause/traffic:1.0
+          imagePullPolicy: Never
+          env:
+            - {name: STOREFRONT_URL, value: "http://storefront:8080"}
+          securityContext: {allowPrivilegeEscalation: false, runAsNonRoot: true, runAsUser: 1000}
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {cpu: 100m, memory: 48Mi}

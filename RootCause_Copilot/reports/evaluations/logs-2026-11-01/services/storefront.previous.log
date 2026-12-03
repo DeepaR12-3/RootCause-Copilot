@@ -1,0 +1,5 @@
+{"ts": "2026-11-01T06:50:49.130952+00:00", "level": "INFO", "service": "storefront", "message": "service started"}
+{"ts": "2026-11-01T06:50:50.974455+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "017236db90a73a95374570d626e190b3"}
+{"ts": "2026-11-01T06:50:53.010490+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "eb6cc92b02b4474ad1de8c699a3e2b5b"}
+{"ts": "2026-11-01T06:50:55.039206+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "82ad2c10618cc1968a71e28da1760445"}
+{"ts": "2026-11-01T06:50:57.104206+00:00", "level": "ERROR", "service": "storefront", "message": "request to inventory timed out: ", "trace_id": "0205083e6469603a4b078ce2f1f48dcf"}

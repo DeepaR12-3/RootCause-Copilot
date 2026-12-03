@@ -1,0 +1,185 @@
+[
+  {
+    "detected_at": "2026-11-01T12:45:37.075040+05:30",
+    "incident": "HTTP 5xx error spike on payment",
+    "scenario": "http_500",
+    "expected": "application_error",
+    "before": [
+      "application_error (strong)",
+      "dependency_failure (strong)"
+    ],
+    "after": [
+      "application_error (strong)",
+      "dependency_failure (strong)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T12:53:48.879367+05:30",
+    "incident": "High response latency on inventory",
+    "scenario": "NO FAULT (false alarm)",
+    "expected": null,
+    "before": [
+      "network_latency (weak)"
+    ],
+    "after": [],
+    "undetermined_after": true
+  },
+  {
+    "detected_at": "2026-11-01T13:02:02.054247+05:30",
+    "incident": "High response latency on storefront",
+    "scenario": "NO FAULT (false alarm)",
+    "expected": null,
+    "before": [
+      "network_latency (weak)"
+    ],
+    "after": [],
+    "undetermined_after": true
+  },
+  {
+    "detected_at": "2026-11-01T13:03:50.002871+05:30",
+    "incident": "Service unavailable on payment",
+    "scenario": "pod_crash",
+    "expected": "pod_terminated",
+    "before": [
+      "pod_terminated (moderate)"
+    ],
+    "after": [
+      "pod_terminated (strong)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:06:38.238657+05:30",
+    "incident": "CrashLoopBackOff on payment",
+    "scenario": "container_restart",
+    "expected": "app_crash",
+    "before": [
+      "app_crash (strong)",
+      "network_latency (weak)",
+      "packet_loss (moderate)"
+    ],
+    "after": [
+      "app_crash (strong)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:09:26.017358+05:30",
+    "incident": "Service unavailable on shop-db",
+    "scenario": "database_failure",
+    "expected": "db_unavailable",
+    "before": [
+      "db_unavailable (strong)",
+      "app_crash (moderate)",
+      "packet_loss (moderate)",
+      "network_latency (weak)"
+    ],
+    "after": [
+      "db_unavailable (strong)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:12:41.915266+05:30",
+    "incident": "High CPU usage on inventory",
+    "scenario": "cpu_pressure",
+    "expected": "cpu_saturation",
+    "before": [
+      "cpu_saturation (moderate)",
+      "network_latency (weak)"
+    ],
+    "after": [
+      "cpu_saturation (moderate)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:15:45.120960+05:30",
+    "incident": "Container OOMKilled on inventory",
+    "scenario": "memory_pressure",
+    "expected": "memory_exhaustion",
+    "before": [
+      "memory_exhaustion (moderate)",
+      "packet_loss (strong)"
+    ],
+    "after": [
+      "memory_exhaustion (strong)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:18:48.025094+05:30",
+    "incident": "High response latency on storefront",
+    "scenario": "network_latency",
+    "expected": "network_latency",
+    "before": [
+      "network_latency (moderate)"
+    ],
+    "after": [
+      "network_latency (moderate)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:21:50.695638+05:30",
+    "incident": "HTTP 5xx error spike on storefront",
+    "scenario": "packet_loss",
+    "expected": "packet_loss",
+    "before": [
+      "packet_loss (strong)",
+      "network_latency (weak)"
+    ],
+    "after": [
+      "packet_loss (strong)",
+      "network_latency (weak)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:24:38.160171+05:30",
+    "incident": "CrashLoopBackOff on payment",
+    "scenario": "invalid_config",
+    "expected": "invalid_config",
+    "before": [
+      "invalid_config (strong)",
+      "network_latency (weak)",
+      "app_crash (moderate)",
+      "packet_loss (moderate)"
+    ],
+    "after": [
+      "invalid_config (strong)",
+      "app_crash (moderate)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:27:40.840859+05:30",
+    "incident": "HTTP 5xx error spike on payment",
+    "scenario": "http_500",
+    "expected": "application_error",
+    "before": [
+      "application_error (strong)",
+      "app_crash (moderate)",
+      "dependency_failure (strong)"
+    ],
+    "after": [
+      "application_error (strong)",
+      "dependency_failure (strong)"
+    ],
+    "undetermined_after": false
+  },
+  {
+    "detected_at": "2026-11-01T13:30:28.455822+05:30",
+    "incident": "Readiness probe failing on inventory",
+    "scenario": "readiness_failure",
+    "expected": "readiness_failure",
+    "before": [
+      "readiness_failure (strong)"
+    ],
+    "after": [
+      "readiness_failure (strong)"
+    ],
+    "undetermined_after": false
+  }
+]

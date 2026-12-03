@@ -1,0 +1,496 @@
+{
+  "runs": [
+    {
+      "batch": "b2667568",
+      "scenario": "http_500",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "application_error",
+      "injected_at": "2026-11-01T12:45:04.925576+05:30",
+      "cleared_at": "2026-11-01T12:46:09.040006+05:30",
+      "detection_delay_s": 32.1,
+      "notes": null,
+      "incident": "HTTP 5xx error spike on payment",
+      "incident_status": "resolved",
+      "incident_duration_s": 122,
+      "signals": [
+        "http_5xx_spike@payment",
+        "http_5xx_spike@storefront"
+      ],
+      "evidence_items": 28,
+      "evidence_sources": [
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "application_error",
+        "dependency_failure"
+      ],
+      "support": [
+        "strong",
+        "strong"
+      ],
+      "citations_top": 3,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "pod_crash",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "pod_terminated",
+      "injected_at": "2026-11-01T13:03:37.508397+05:30",
+      "cleared_at": "2026-11-01T13:04:22.612108+05:30",
+      "detection_delay_s": 12.5,
+      "notes": null,
+      "incident": "Service unavailable on payment",
+      "incident_status": "resolved",
+      "incident_duration_s": 77,
+      "signals": [
+        "high_latency@storefront",
+        "restart_spike@payment",
+        "service_unavailable@payment"
+      ],
+      "evidence_items": 25,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "pod_terminated"
+      ],
+      "support": [
+        "moderate"
+      ],
+      "citations_top": 2,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "container_restart",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "app_crash",
+      "injected_at": "2026-11-01T13:06:32.697061+05:30",
+      "cleared_at": "2026-11-01T13:07:11.788032+05:30",
+      "detection_delay_s": 5.5,
+      "notes": null,
+      "incident": "CrashLoopBackOff on payment",
+      "incident_status": "resolved",
+      "incident_duration_s": 137,
+      "signals": [
+        "crash_loop@payment",
+        "high_latency@storefront",
+        "http_5xx_spike@storefront",
+        "restart_spike@payment",
+        "service_connectivity_failure@storefront",
+        "service_unavailable@payment"
+      ],
+      "evidence_items": 31,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "app_crash",
+        "network_latency",
+        "packet_loss"
+      ],
+      "support": [
+        "strong",
+        "weak",
+        "moderate"
+      ],
+      "citations_top": 6,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "database_failure",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "db_unavailable",
+      "injected_at": "2026-11-01T13:09:21.836717+05:30",
+      "cleared_at": "2026-11-01T13:10:13.605174+05:30",
+      "detection_delay_s": 4.2,
+      "notes": null,
+      "incident": "Service unavailable on shop-db",
+      "incident_status": "resolved",
+      "incident_duration_s": 150,
+      "signals": [
+        "db_connection_failure@inventory",
+        "high_latency@inventory",
+        "high_latency@storefront",
+        "http_5xx_spike@inventory",
+        "http_5xx_spike@storefront",
+        "service_connectivity_failure@storefront",
+        "service_unavailable@shop-db"
+      ],
+      "evidence_items": 21,
+      "evidence_sources": [
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "db_unavailable",
+        "app_crash",
+        "packet_loss",
+        "network_latency"
+      ],
+      "support": [
+        "strong",
+        "moderate",
+        "moderate",
+        "weak"
+      ],
+      "citations_top": 3,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "cpu_pressure",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "cpu_saturation",
+      "injected_at": "2026-11-01T13:12:23.657544+05:30",
+      "cleared_at": "2026-11-01T13:13:15.759378+05:30",
+      "detection_delay_s": 18.3,
+      "notes": null,
+      "incident": "High CPU usage on inventory",
+      "incident_status": "resolved",
+      "incident_duration_s": 138,
+      "signals": [
+        "high_cpu@inventory",
+        "high_latency@inventory",
+        "high_latency@storefront"
+      ],
+      "evidence_items": 21,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "cpu_saturation",
+        "network_latency"
+      ],
+      "support": [
+        "moderate",
+        "weak"
+      ],
+      "citations_top": 1,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "memory_pressure",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "memory_exhaustion",
+      "injected_at": "2026-11-01T13:15:25.824189+05:30",
+      "cleared_at": "2026-11-01T13:16:17.657477+05:30",
+      "detection_delay_s": 19.3,
+      "notes": null,
+      "incident": "Container OOMKilled on inventory",
+      "incident_status": "resolved",
+      "incident_duration_s": 168,
+      "signals": [
+        "high_latency@storefront",
+        "oom_killed@inventory",
+        "restart_spike@inventory",
+        "service_connectivity_failure@storefront",
+        "service_unavailable@inventory"
+      ],
+      "evidence_items": 26,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "memory_exhaustion",
+        "packet_loss"
+      ],
+      "support": [
+        "moderate",
+        "strong"
+      ],
+      "citations_top": 3,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "network_latency",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "network_latency",
+      "injected_at": "2026-11-01T13:18:33.834517+05:30",
+      "cleared_at": "2026-11-01T13:19:19.784448+05:30",
+      "detection_delay_s": 14.2,
+      "notes": null,
+      "incident": "High response latency on storefront",
+      "incident_status": "resolved",
+      "incident_duration_s": 137,
+      "signals": [
+        "high_latency@storefront"
+      ],
+      "evidence_items": 20,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "network_latency"
+      ],
+      "support": [
+        "moderate"
+      ],
+      "citations_top": 1,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "packet_loss",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "packet_loss",
+      "injected_at": "2026-11-01T13:21:29.892524+05:30",
+      "cleared_at": "2026-11-01T13:22:24.716793+05:30",
+      "detection_delay_s": 20.8,
+      "notes": null,
+      "incident": "HTTP 5xx error spike on storefront",
+      "incident_status": "resolved",
+      "incident_duration_s": 137,
+      "signals": [
+        "high_latency@storefront",
+        "http_5xx_spike@storefront",
+        "service_connectivity_failure@storefront"
+      ],
+      "evidence_items": 21,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "packet_loss",
+        "network_latency"
+      ],
+      "support": [
+        "strong",
+        "weak"
+      ],
+      "citations_top": 5,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "invalid_config",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "invalid_config",
+      "injected_at": "2026-11-01T13:24:34.783125+05:30",
+      "cleared_at": "2026-11-01T13:25:10.880029+05:30",
+      "detection_delay_s": 3.4,
+      "notes": null,
+      "incident": "CrashLoopBackOff on payment",
+      "incident_status": "resolved",
+      "incident_duration_s": 137,
+      "signals": [
+        "crash_loop@payment",
+        "high_latency@storefront",
+        "http_5xx_spike@storefront",
+        "restart_spike@payment",
+        "service_connectivity_failure@storefront",
+        "service_unavailable@payment"
+      ],
+      "evidence_items": 31,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "invalid_config",
+        "network_latency",
+        "app_crash",
+        "packet_loss"
+      ],
+      "support": [
+        "strong",
+        "weak",
+        "moderate",
+        "moderate"
+      ],
+      "citations_top": 3,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "http_500",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "application_error",
+      "injected_at": "2026-11-01T13:27:20.962804+05:30",
+      "cleared_at": "2026-11-01T13:28:12.843543+05:30",
+      "detection_delay_s": 19.9,
+      "notes": null,
+      "incident": "HTTP 5xx error spike on payment",
+      "incident_status": "resolved",
+      "incident_duration_s": 122,
+      "signals": [
+        "http_5xx_spike@payment",
+        "http_5xx_spike@storefront"
+      ],
+      "evidence_items": 23,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "application_error",
+        "app_crash",
+        "dependency_failure"
+      ],
+      "support": [
+        "strong",
+        "moderate",
+        "strong"
+      ],
+      "citations_top": 3,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "readiness_failure",
+      "runtime": "local",
+      "status": "detected",
+      "expected": "readiness_failure",
+      "injected_at": "2026-11-01T13:30:22.918238+05:30",
+      "cleared_at": "2026-11-01T13:30:59.659012+05:30",
+      "detection_delay_s": 5.5,
+      "notes": null,
+      "incident": "Readiness probe failing on inventory",
+      "incident_status": "resolved",
+      "incident_duration_s": 91,
+      "signals": [
+        "readiness_failure@inventory"
+      ],
+      "evidence_items": 13,
+      "evidence_sources": [
+        "history",
+        "kubernetes",
+        "logs",
+        "prometheus",
+        "topology",
+        "traces"
+      ],
+      "diagnosis_status": "done",
+      "predicted": [
+        "readiness_failure"
+      ],
+      "support": [
+        "strong"
+      ],
+      "citations_top": 3,
+      "top1_correct": true,
+      "top3_correct": true
+    },
+    {
+      "batch": "05dca1f7",
+      "scenario": "control",
+      "runtime": "local",
+      "status": "clean",
+      "expected": null,
+      "injected_at": "2026-11-01T13:33:09.732927+05:30",
+      "cleared_at": "2026-11-01T13:35:39.949378+05:30",
+      "detection_delay_s": null,
+      "notes": null
+    }
+  ],
+  "incidents_outside_experiments": [
+    {
+      "title": "High response latency on inventory",
+      "status": "resolved",
+      "detected_at": "2026-11-01T12:53:48.879367+05:30",
+      "resolved_at": "2026-11-01T12:55:55.296613+05:30",
+      "signals": [
+        "high_latency@inventory inventory p95 latency 0.97s",
+        "high_latency@storefront storefront p95 latency 1.00s",
+        "high_latency@payment payment p95 latency 0.88s"
+      ],
+      "predicted": [
+        "network_latency"
+      ]
+    },
+    {
+      "title": "High response latency on storefront",
+      "status": "resolved",
+      "detected_at": "2026-11-01T13:02:02.054247+05:30",
+      "resolved_at": "2026-11-01T13:03:34.734914+05:30",
+      "signals": [
+        "high_latency@storefront storefront p95 latency 0.71s"
+      ],
+      "predicted": [
+        "network_latency"
+      ]
+    }
+  ],
+  "diagnosis_counts": {
+    "rules:done": 13
+  }
+}

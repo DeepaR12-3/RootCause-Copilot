@@ -1,0 +1,73 @@
+Browser: chrome headless
+PASS [auth] signed-out visitor is sent to the login page :: http://127.0.0.1:8000/login
+PASS [states] wrong password shows the server's message
+PASS [auth] correct login opens the dashboard
+PASS [real data] Overview: open-incident tile matches the API :: API open_total=1
+PASS [real data] Overview: healthy count matches the API :: 5 / 5
+PASS [real data] Overview: resolved count matches the API :: API resolved_7d=23
+PASS [real data] Overview: every service from the API is listed
+PASS [real data] Overview: runtime is shown as local
+PASS [layout] Overview: no sideways page scroll at 1280x590
+PASS [layout] sidebar: all 12 links are reachable at this height :: 12 links
+PASS [real data] created a labelled test incident through the API :: 08ce57fb-e90c-44d9-a3be-907ba64e54ba
+PASS [real data] Active incidents: the new incident appears with no reload (live polling)
+PASS [states] Active incidents: empty search says nothing matched
+PASS [real data] new incident's page opens, with its evidence frozen
+PASS [real data] resolving through the API updates the open page with no reload
+PASS [real data] History: newest incidents from the API are listed :: 5 of 5
+PASS [real data] History: the test incident is listed
+PASS [real data] History: number of rows matches the API :: 24 rows
+PASS [real data] History: severity filter matches the API :: 9 critical
+PASS [layout] History: no sideways page scroll at 1280x590
+PASS [real data] RCA: summary matches the API
+PASS [rca] RCA: section "Confirmed facts" is shown
+PASS [rca] RCA: section "Inferences" is shown
+PASS [rca] RCA: section "Hypotheses, ranked" is shown
+PASS [rca] RCA: ranked hypotheses come from the API, in order :: pod_terminated
+PASS [rca] RCA: no confidence percentage is shown
+PASS [rca] RCA: every saved analysis can be chosen :: 6 analyses
+PASS [layout] RCA: no sideways page scroll at 1280x590
+PASS [rca] RCA: choosing the rules analysis shows its result :: db_unavailable/strong
+PASS [rca] RCA: choosing the llm-only analysis shows its result :: pod_terminated/weak
+PASS [rca] RCA: an evidence item expands
+PASS [rca] RCA: dry run reports what would happen and changes nothing
+PASS [real data] RCA evidence tab: item count matches the API :: 22 items
+PASS [real data] RCA timeline: entry count matches the API :: 17 entries
+PASS [real data] Evidence explorer: search matches the API :: 3 items
+PASS [real data] Evidence explorer: source filter matches the API :: 3 items
+PASS [states] Evidence explorer: empty result is explained
+PASS [metrics] Metrics: chart lines are drawn from real data :: 14 lines
+PASS [real data] Metrics: API has real points for the chart :: 20 points, query: sum by (service) (rate(http_requests_total[1m]))
+PASS [metrics] Metrics: hovering shows a tooltip
+PASS [metrics] Metrics: each chart has a table view
+PASS [layout] Metrics: no sideways page scroll at 1280x590
+PASS [layout] Cluster health: no sideways page scroll at 1280x590
+PASS [layout] Logs: no sideways page scroll at 1280x590
+PASS [layout] Traces: no sideways page scroll at 1280x590
+PASS [real data] Traces: selecting a trace shows its spans
+PASS [layout] Knowledge base: no sideways page scroll at 1280x590
+PASS [real data] Knowledge base: real semantic search returns the right guide
+PASS [layout] Fault lab: no sideways page scroll at 1280x590
+PASS [layout] Evaluation: no sideways page scroll at 1280x590
+PASS [layout] Settings: no sideways page scroll at 1280x590
+PASS [real data] Settings: audit log shows the verification's own actions
+FAIL [console] no console errors or warnings in normal use :: warning: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransiti
+PASS [console] no uncaught page errors
+PASS [network] no failed requests
+PASS [network] no 4xx or 5xx responses
+PASS [states] loading state is shown while data is on its way
+PASS [states] Incident history: API failure shows the error, and the page survives
+PASS [states] Evidence explorer: API failure shows the error, and the page survives
+PASS [states] Cluster health: API failure shows the error, and the page survives
+PASS [states] Logs: API failure shows the error, and the page survives
+PASS [states] Metrics: Prometheus failure is shown on every chart :: 5 of 5
+PASS [states] backend completely unreachable: an error shows, not a blank page :: Failed to fetch
+PASS [states] History: empty state
+PASS [states] Metrics: empty state
+PASS [states] Evaluation: empty state invents no numbers
+PASS [states] expired session returns to the login page :: http://127.0.0.1:8000/login
+PASS [layout] full-hd (1920x1080): no sideways page scroll
+PASS [layout] dark-laptop (1280x590): no sideways page scroll
+FAIL [layout] phone (390x844): no sideways page scroll :: overview +143px, evaluation +282px
+
+68 of 70 checks passed

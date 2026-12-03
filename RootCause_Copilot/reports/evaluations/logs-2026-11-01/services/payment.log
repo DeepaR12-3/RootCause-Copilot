@@ -1,0 +1,30 @@
+{"ts": "2026-11-01T07:55:13.737388+00:00", "level": "INFO", "service": "payment", "message": "service started"}
+{"ts": "2026-11-01T07:57:21.350901+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "b10206be2265332d26c85e4f871b1771"}
+{"ts": "2026-11-01T07:57:26.144638+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "c4ba14a315b0f4a6bdfafbd9c094ced7"}
+{"ts": "2026-11-01T07:57:27.274628+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "728a5254e590cf07b89b8c946d842114"}
+{"ts": "2026-11-01T07:57:29.084753+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "7ab733b1947095327caf5dee6a5f6ec9"}
+{"ts": "2026-11-01T07:57:29.672831+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "4244d676621630e5d7014334f7ccc508"}
+{"ts": "2026-11-01T07:57:30.829290+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "ea7fc6efc343bd55654766e85f349242"}
+{"ts": "2026-11-01T07:57:35.053679+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "47398e1b2c7663c5d91fc325eb10344a"}
+{"ts": "2026-11-01T07:57:35.622964+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "89b50b25c5afc8e11be56b9a51c153ea"}
+{"ts": "2026-11-01T07:57:37.292900+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "d3332782f35045d7a8e3565aea641a16"}
+{"ts": "2026-11-01T07:57:43.265066+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "2b71419f8243cddf24e58a87681d3420"}
+{"ts": "2026-11-01T07:57:45.584583+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "7344d9b182fa11265f5b183b8c2a65ea"}
+{"ts": "2026-11-01T07:57:46.741005+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "806279c129f3b43a818aa39749f481b1"}
+{"ts": "2026-11-01T07:57:52.426935+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "356b0a101ad775e869da875b0e62b542"}
+{"ts": "2026-11-01T07:57:52.987231+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "848a5dbd9c8c0c6249bc1729500822f9"}
+{"ts": "2026-11-01T07:57:54.695598+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "5c0d0d0aa02156ae438e63d019791978"}
+{"ts": "2026-11-01T07:57:57.292147+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "a51bc3332d221aa8e00bf8ae0d16fed7"}
+{"ts": "2026-11-01T07:57:58.434309+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "f9c9f29ade47a64851b9a306723112ae"}
+{"ts": "2026-11-01T07:58:01.936497+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "a6164d12cd513366360110b0a960cf8b"}
+{"ts": "2026-11-01T07:58:07.800011+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "2aaca7f6ad97addccad6bd71435e2069"}
+{"ts": "2026-11-01T07:58:10.718415+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "73e0ac87cf4f64740a8f5ac0c625389f"}
+{"ts": "2026-11-01T07:58:11.956933+00:00", "level": "ERROR", "service": "payment", "message": "unhandled exception while processing request: KeyError 'currency'", "trace_id": "e4b8ad3c5421e379fee614bf2cdcce5d"}
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host

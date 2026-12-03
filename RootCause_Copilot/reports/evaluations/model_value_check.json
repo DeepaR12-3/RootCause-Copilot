@@ -1,0 +1,31 @@
+{
+  "llama3.2:1b": {
+    "analyses": 10,
+    "llm_ok": 8,
+    "llm_failed": 2,
+    "llm_no_valid": 0,
+    "analyses_with_model_explanation_on_top_cause": 6,
+    "analyses_with_documents_retrieved": 10,
+    "document_citations_by_model": 0,
+    "extra_llm_only_hypotheses": 5,
+    "samples": [
+      "payment was stopped from outside, not by its own error, and restarted once. Model's reading: The evidence suggests that the payment container was terminated externally, as indicated by the 'reason Terminated' and 'exit code 137'. This is consistent with the 'p",
+      "payment exits with an error soon after starting, and Kubernetes-style backoff delays each restart. Model's reading: The container exits with code 1 (Error) and restarting in 20s, indicating a persistent issue.",
+      "inventory is using most of a CPU core, which slows every request it handles. Model's reading: The inventory logs show a ConnectionResetError, which is a common error that can be caused by a high CPU usage or a network issue. The shop-db pod is also running and"
+    ]
+  },
+  "qwen2.5:1.5b": {
+    "analyses": 10,
+    "llm_ok": 2,
+    "llm_failed": 1,
+    "llm_no_valid": 7,
+    "analyses_with_model_explanation_on_top_cause": 1,
+    "analyses_with_documents_retrieved": 10,
+    "document_citations_by_model": 0,
+    "extra_llm_only_hypotheses": 0,
+    "samples": [
+      "storefront sees timeouts on some upstream calls while the upstream services stay healthy, which points at the network path, not the services.",
+      "Services that depend on the database report failed connections; their errors and any storefront failures follow from that. Model's reading: The service is stopped and ready=False, indicating that the database is unavailable."
+    ]
+  }
+}

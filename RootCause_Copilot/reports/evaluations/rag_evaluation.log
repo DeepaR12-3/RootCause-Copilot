@@ -1,0 +1,39 @@
+﻿{
+ "baseline": {
+  "incidents": 10,
+  "document_at_1": 6,
+  "document_at_3": 6,
+  "section_at_3": 6,
+  "mean_reciprocal_rank": 0.6
+ },
+ "evidence_only": {
+  "incidents": 10,
+  "document_at_1": 6,
+  "document_at_3": 8,
+  "section_at_3": 8,
+  "mean_reciprocal_rank": 0.683
+ },
+ "with_rules": {
+  "incidents": 10,
+  "document_at_1": 7,
+  "document_at_3": 10,
+  "section_at_3": 10,
+  "mean_reciprocal_rank": 0.817
+ }
+}
+pod_crash: llm=ok 31.0s prompt_tokens=658 output_tokens=66 cited=['D1', 'D2'] removed=[] error=
+container_restart: llm=ok 38.7s prompt_tokens=768 output_tokens=105 cited=['D1', 'D2'] removed=[] error=
+database_failure: llm=ok 40.6s prompt_tokens=715 output_tokens=110 cited=['D1', 'D2'] removed=[] error=
+cpu_pressure: llm=failed 101.8s prompt_tokens=None output_tokens=None cited=[] removed=None error=Model output cut off at the output token limit: {
+ "evidence": [
+  "E1",
+  "E2",
+  "E3",
+ 
+memory_pressure: llm=ok 32.3s prompt_tokens=810 output_tokens=88 cited=['D1', 'D2'] removed=[] error=
+network_latency: llm=ok 32.3s prompt_tokens=735 output_tokens=127 cited=['D1', 'D2'] removed=[] error=
+packet_loss: llm=ok 27.1s prompt_tokens=755 output_tokens=75 cited=['D1', 'D2'] removed=[] error=
+invalid_config: llm=ok 28.8s prompt_tokens=731 output_tokens=84 cited=['D1', 'D2'] removed=[] error=
+http_500: llm=ok 32.9s prompt_tokens=737 output_tokens=133 cited=['D1', 'D2'] removed=[] error=
+readiness_failure: llm=ok 23.7s prompt_tokens=541 output_tokens=89 cited=['D1', 'D2'] removed=[] error=
+D:\New\Projects\RootCause Copilot\reports\evaluations\rag_evaluation.md
